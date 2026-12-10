@@ -58,13 +58,25 @@
   {% endcapture %}
   <title>{{ seo_title }}</title>
 
-  {% if page_description %}
-    <meta name="description" content="{{ page_description | escape }}">
-  {% else %}
-    <meta name="description" content="{{ shop.description | escape }}">
-  {% endif %}
+  {%- comment -%}
+    Each indexed page has its own description. Other pages use the description set in
+    Shopify admin (Search engine listing), and get no description tag if it is blank.
+    There is no store-wide fallback, so search results don't repeat one sentence.
+  {%- endcomment -%}
+  {%- if template.name == 'index' -%}
+    {%- assign meta_description = 'TRZI is a Qatari fashion label reimagining the abaya with modern, minimal designs rooted in Gulf heritage. Explore the latest collection online.' -%}
+  {%- elsif template.name == 'collection' and collection.handle == 'abayas' -%}
+    {%- assign meta_description = 'Shop TRZI abayas: contemporary cuts and refined fabrics that carry Qatari tradition into everyday modern wear. Discover the newest styles.' -%}
+  {%- elsif template.name == 'page' and page.handle == 'about' -%}
+    {%- assign meta_description = 'Meet TRZI, a Qatar-born brand celebrating the modern woman by bridging a Qatari cultural garment with the global fashion world.' -%}
+  {%- else -%}
+    {%- assign meta_description = page_description | strip_html | strip -%}
+  {%- endif -%}
+  {%- unless meta_description == blank -%}
+    <meta name="description" content="{{ meta_description | escape }}">
+  {%- endunless -%}
 
-  {% render 'social-meta' %}
+  {% render 'social-meta', meta_description: meta_description %}
 
   <!-- CSS ================================================================== -->
 

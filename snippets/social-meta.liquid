@@ -3,7 +3,7 @@
 {%- assign og_title = page_title -%}
 {%- assign og_url = canonical_url -%}
 {%- assign og_type = 'website' -%}
-{%- assign og_description = page_description | default: shop.description | default: shop.name -%}
+{%- assign og_description = meta_description | default: page_description | default: page_title -%}
 
 {%- if template.name == 'product' -%}
   {%- assign og_title = product.title | strip_html -%}
@@ -43,7 +43,7 @@
 <meta property="og:url" content="{{ og_url }}">
 <meta property="og:title" content="{{ og_title }}">
 <meta property="og:type" content="{{ og_type }}">
-<meta property="og:description" content="{{ og_description }}">
+<meta property="og:description" content="{{ og_description | strip_html | escape }}">
 {%- if template.name == 'product' -%}
   <meta property="og:price:amount" content="{{ product.price | money_without_currency | strip_html }}">
   <meta property="og:price:currency" content="{{ cart.currency.iso_code }}">
@@ -54,4 +54,4 @@
 <meta name="twitter:site" content="{{ settings.twitter_link | split: 'twitter.com/' | last | prepend: '@' }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ og_title }}">
-<meta name="twitter:description" content="{{ og_description }}">
+<meta name="twitter:description" content="{{ og_description | strip_html | escape }}">
