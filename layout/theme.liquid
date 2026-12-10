@@ -5,18 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="{{ settings.accent_secondary }}">
   {%- comment -%}
-    Only the homepage, the About page, the Abayas collection and product pages may be indexed.
-    Every other collection, page, blog, article and search page gets noindex automatically.
-    Allowed handles: page 'about', collection 'abayas'. Everything else, including shop, ready-to-wear,
-    daily-attire, head-scarfs, merch, scnts, latest-collection, all, services, wishlist, is hidden.
+    Pages Google may show in search results: the homepage, product pages, the
+    collections 'abayas', 'latest-collection' and 'shop', and the pages 'about',
+    'services' and 'shop'. Every other page gets noindex automatically.
+    To show another page, add its handle to the lists below.
   {%- endcomment -%}
+  {%- assign indexed_collections = 'abayas,latest-collection,shop' | split: ',' -%}
+  {%- assign indexed_pages = 'about,services,shop' | split: ',' -%}
   {%- assign allow_index = false -%}
   {%- if template.name == 'index' or template.name == 'product' -%}
     {%- assign allow_index = true -%}
-  {%- elsif template.name == 'collection' and collection.handle == 'abayas' -%}
+  {%- elsif template.name == 'collection' and indexed_collections contains collection.handle -%}
     {%- assign allow_index = true -%}
-  {%- elsif template.name == 'page' and page.handle == 'about' -%}
+  {%- elsif template.name == 'page' and indexed_pages contains page.handle -%}
     {%- assign allow_index = true -%}
+  {%- endif -%}
+  {%- if current_tags or current_page != 1 -%}
+    {%- assign allow_index = false -%}
   {%- endif -%}
   {%- unless allow_index -%}
     <meta name="robots" content="noindex, follow">
@@ -60,9 +65,9 @@
 
   {%- comment -%}
     Every page gets its own meta description, so search results never repeat the
-    store-wide description. Homepage, Abayas and About use fixed text. Other pages use
-    the description written in Shopify admin when there is one, and otherwise text built
-    from that page's own title, so no two pages share one.
+    store-wide description. The description written in Shopify admin (Search engine
+    listing) always wins. Only when it is blank does the page use the text below,
+    which is unique to each page. The homepage always uses its own text here.
   {%- endcomment -%}
   {%- assign admin_description = page_description | strip_html | strip -%}
   {%- if admin_description == shop.description -%}
@@ -106,12 +111,6 @@
             {%- capture meta_description -%}Shop the {{ collection.title | strip_html }} collection by TRZI: modern pieces inspired by Qatari heritage.{%- endcapture -%}
           {%- endif -%}
       {%- endcase -%}
-      {%- if current_tags -%}
-        {%- capture meta_description -%}{{ meta_description }} Filtered by {{ current_tags | join: ', ' }}.{%- endcapture -%}
-      {%- endif -%}
-      {%- if current_page != 1 -%}
-        {%- capture meta_description -%}{{ meta_description }} Page {{ current_page }}.{%- endcapture -%}
-      {%- endif -%}
 
     {%- when 'list-collections' -%}
       {%- assign meta_description = 'Explore all TRZI collections, from abayas to ready-to-wear and accessories, in one place.' -%}
@@ -122,6 +121,8 @@
           {%- assign meta_description = 'Meet TRZI, a Qatar-born brand celebrating the modern woman by bridging a Qatari cultural garment with the global fashion world.' -%}
         {%- when 'contact', 'contact-us' -%}
           {%- assign meta_description = 'Get in touch with TRZI for questions about orders, sizing or our collections. We are happy to help.' -%}
+        {%- when 'shop' -%}
+          {%- assign meta_description = 'Shop TRZI online: abayas, ready-to-wear and accessories designed in Qatar for the modern woman.' -%}
         {%- when 'services' -%}
           {%- assign meta_description = 'Learn about the services TRZI offers to make shopping for your abaya simple and personal.' -%}
         {%- when 'wishlist', 'swym-wishlist' -%}
@@ -169,6 +170,17 @@
         {%- capture meta_description -%}{{ page_title | strip_html | strip }} | TRZI{%- endcapture -%}
       {%- endif -%}
   {%- endcase -%}
+  {%- if admin_description != blank and template.name != 'index' -%}
+    {%- assign meta_description = admin_description -%}
+  {%- endif -%}
+  {%- if template.name == 'collection' -%}
+    {%- if current_tags -%}
+      {%- capture meta_description -%}{{ meta_description }} Filtered by {{ current_tags | join: ', ' }}.{%- endcapture -%}
+    {%- endif -%}
+    {%- if current_page != 1 -%}
+      {%- capture meta_description -%}{{ meta_description }} Page {{ current_page }}.{%- endcapture -%}
+    {%- endif -%}
+  {%- endif -%}
   {%- unless meta_description == blank -%}
     <meta name="description" content="{{ meta_description | escape }}">
   {%- endunless -%}
