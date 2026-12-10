@@ -1,0 +1,2901 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "text_color": "#000000",
+    "bg_color": "#ffffff",
+    "secondary_bg_color": "#ffffff",
+    "accent_bright": "#323433",
+    "accent_secondary": "#323433",
+    "site_border_color": "#323433",
+    "link_color": "#000000",
+    "link_hover_color": "#000000",
+    "announcement_bg": "#323433",
+    "announcement_text": "#ffffff",
+    "header_bg": "#f6f5f3",
+    "header_link": "#323433",
+    "header_link_hover": "#323433",
+    "menu_bg_color": "#f6f5f3",
+    "menu_border_color": "#f6f5f3",
+    "menu_link_color": "#323433",
+    "menu_link_hover_color": "#323433",
+    "submenu_bg_color": "#ffffff",
+    "submenu_link_color": "#323433",
+    "submenu_link_hover_color": "#323433",
+    "menu_transparent_color": "#ffffff",
+    "footer_bg": "#f6f5f3",
+    "footer_border": "#f6f5f3",
+    "footer_text": "#323433",
+    "footer_link": "#323433",
+    "footer_link_hover": "#323433",
+    "type_heading_font": "helvetica_n4",
+    "type_heading_size": 100,
+    "type_base_font": "helvetica_n4",
+    "type_body_size": 100,
+    "animations_enable": true,
+    "product_grid_outline": true,
+    "instagram_link": "https://www.instagram.com/trziofficial/",
+    "facebook_link": "",
+    "twitter_link": "https://maps.app.goo.gl/vtFdGRXrstnFvABx6",
+    "pinterest_link": "",
+    "image_hover_enable": false,
+    "product_grid_aspect_ratio": 1.4,
+    "product_grid_center": true,
+    "sale_tags_enable": true,
+    "sale_background_color": "#323433",
+    "sale_text_color": "#ffffff",
+    "quickview_enable": false,
+    "variant_lines": true,
+    "color_swatches": true,
+    "favicon": "shopify://shop_images/trzi_logo_thumbnail.png",
+    "enable_cart_dropdown": true,
+    "enable_estimate_shipping": false,
+    "checkout_logo_image": "shopify://shop_images/trzi_aligned_logo.png",
+    "checkout_logo_position": "left",
+    "checkout_logo_size": "small",
+    "checkout_body_background_color": "#ffffff",
+    "checkout_input_background_color_mode": "white",
+    "checkout_sidebar_background_color": "#f6f5f3",
+    "checkout_heading_font": "Source Sans Pro",
+    "checkout_body_font": "Source Sans Pro",
+    "checkout_accent_color": "#000000",
+    "checkout_button_color": "#000000",
+    "checkout_error_color": "#910505",
+    "sections": {
+      "header": {
+        "type": "header",
+        "settings": {
+          "header_style": "drawer",
+          "logo": "shopify://shop_images/trzi_aligned_logo.png",
+          "logo_max_limit": 160,
+          "main_menu_linklist": "new-menu",
+          "enable_search": true,
+          "enable_account": false,
+          "header_sticky": "static",
+          "transparent_home": false,
+          "transparent_collection": false,
+          "transparent_article": false
+        }
+      },
+      "announcement": {
+        "type": "announcement",
+        "settings": {
+          "enable": false,
+          "message": "SIGN UP TO GET 10% OFF",
+          "more": "",
+          "url": ""
+        }
+      },
+      "footer": {
+        "type": "footer",
+        "blocks": {
+          "footer-0": {
+            "type": "linklist",
+            "settings": {
+              "linklist": "main-menu"
+            }
+          },
+          "1434a373-5fbd-40f6-ab3a-42be65d1ca2e": {
+            "type": "linklist",
+            "settings": {
+              "linklist": "footer"
+            }
+          },
+          "footer-1": {
+            "type": "social",
+            "settings": {
+              "title": "Contact Us",
+              "richtext": "<p><a href=\"tel:+97466777595\" title=\"tel:+97466777595\">+974 6677 7595</a></p><p><a href=\"mailto:info@trziofficial.com\" title=\"mailto:info@trziofficial.com\">info@trziofficial.com<br/><br/></a>Msheireb Downtown Doha, <br/>Doha Design District,<br/>Doha, Qatar</p>"
+            }
+          },
+          "fa63dd4b-1e88-405f-a738-f63acabe010f": {
+            "type": "text",
+            "settings": {
+              "title": "Working Hours",
+              "text": "<p>Saturday to Thursday: 10am - 8pm</p><p>Friday: Closed</p>"
+            }
+          }
+        },
+        "block_order": [
+          "footer-0",
+          "1434a373-5fbd-40f6-ab3a-42be65d1ca2e",
+          "footer-1",
+          "fa63dd4b-1e88-405f-a738-f63acabe010f"
+        ],
+        "custom_css": [
+          ".site-footer-wrapper a {text-decoration: none;}"
+        ],
+        "settings": {
+          "logo_image_width": 150,
+          "overlay_opacity": 75,
+          "overlay_color": "#ffffff",
+          "footer_secondary_linklist": "",
+          "footer_payment_enable": false,
+          "show_locale_selector": true,
+          "show_currency_selector": true
+        }
+      },
+      "popups": {
+        "type": "popups",
+        "settings": {}
+      },
+      "product": {
+        "type": "product",
+        "blocks": {
+          "product-tab-1": {
+            "type": "tab_richtext",
+            "settings": {
+              "title": "Care Instructions",
+              "raw_content": "<p>• Do not wash</p><p>• Do not iron</p><p>• Steam only</p><p>• Hand-wash or dry-clean</p>"
+            }
+          },
+          "product-tab-3": {
+            "type": "tab_description",
+            "settings": {}
+          }
+        },
+        "block_order": [
+          "product-tab-1",
+          "product-tab-3"
+        ],
+        "settings": {
+          "style": "tabs",
+          "subheading_option": "none",
+          "show_share_buttons": true,
+          "image_layout": "thumbnails",
+          "show_labels": true,
+          "product_sticky_enable": true,
+          "show_payment_button": true,
+          "show_cart_bar": false,
+          "enable_zoom": true,
+          "enable_video_looping": false,
+          "subscriptions_enable_selectors": true
+        }
+      },
+      "page-contact": {
+        "type": "page-contact",
+        "blocks": {
+          "contact-1": {
+            "type": "text",
+            "settings": {
+              "title": "Full Name"
+            }
+          },
+          "contact-2": {
+            "type": "email",
+            "settings": {
+              "title": "Email"
+            }
+          },
+          "3f5ebc92-9f06-498a-bac1-8c4b2976f7c7": {
+            "type": "telephone",
+            "settings": {
+              "title": "Phone Number"
+            }
+          },
+          "contact-3": {
+            "type": "body",
+            "settings": {
+              "title": "Message"
+            }
+          }
+        },
+        "block_order": [
+          "contact-1",
+          "contact-2",
+          "3f5ebc92-9f06-498a-bac1-8c4b2976f7c7",
+          "contact-3"
+        ],
+        "custom_css": [],
+        "settings": {
+          "title": "",
+          "terms": false
+        }
+      },
+      "index-hero": {
+        "type": "index-hero",
+        "settings": {
+          "bg_position": "center-center",
+          "height": "screen-height-full",
+          "overlay_opacity": 0,
+          "overlay_color": "#000",
+          "title": "Broadcast theme",
+          "description": "A full featured Shopify theme built for modern commerce",
+          "flex_align": "align--middle-center",
+          "text_color": "text-light",
+          "transparent": true,
+          "link_text": "View products",
+          "link": "/collections/all",
+          "button_color": "btn--white",
+          "button_style": "hero__btn btn btn--large btn--outline caps"
+        }
+      },
+      "index-image-with-text": {
+        "type": "index-image-with-text",
+        "blocks": {
+          "brick-0": {
+            "type": "image",
+            "settings": {
+              "image": "shopify://shop_images/cta-banner1.jpg",
+              "bg_position": "center-center",
+              "overlay_opacity": 0,
+              "overlay_color": "#000000",
+              "title": "New Arrivals",
+              "description": "TERZI blurs the line between a Qatari cultural garment and the global fashion world",
+              "flex_align": "align--middle-center",
+              "text_color": "text-light",
+              "transparent": true,
+              "link_text": "View products",
+              "link": "/collections/all",
+              "button_color": "btn--white",
+              "button_style": "hero__btn btn btn--large btn--outline caps",
+              "video_link": ""
+            }
+          },
+          "brick-1": {
+            "type": "text",
+            "settings": {
+              "subheading": "",
+              "title": "SHOP NOW",
+              "text": "<p>Latest range of Abayas</p>",
+              "text_size": 2,
+              "text_columns": 1,
+              "align_text": "text-center",
+              "text_color": "text-light",
+              "bg_color": "rgba(0,0,0,0)",
+              "button_text": "",
+              "button_url": "",
+              "button_color": "btn--neutral",
+              "button_style": "caps--large"
+            }
+          }
+        },
+        "block_order": [
+          "brick-0",
+          "brick-1"
+        ],
+        "disabled": true,
+        "settings": {
+          "height": "screen-height-three-quarters",
+          "padding": true,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "index-map": {
+        "type": "index-map",
+        "settings": {
+          "height": "screen-height-one-half",
+          "title": "Map",
+          "address": "<p>123 Fake St.<br/>Vancouver, Canada</p><p>Mon - Fri, 10am - 9pm<br/>Weekends, 11am - 4pm</p>",
+          "button": "Directions",
+          "text_color": "text-dark",
+          "bg_color": "#fbfbfb",
+          "api_key": "",
+          "map_address": "404 Beach Avenue, Vancouver, BC",
+          "zoom": 11,
+          "style": "light",
+          "enable_latlong": false,
+          "lat": "",
+          "long": ""
+        }
+      },
+      "index-slideshow": {
+        "type": "index-slideshow",
+        "blocks": {
+          "index-slideshow-0": {
+            "type": "image",
+            "settings": {
+              "bg_position": "center-center",
+              "overlay_opacity": 0,
+              "overlay_color": "#000000",
+              "title": "Broadcast theme",
+              "description": "The theme you need to take your store the the next level",
+              "flex_align": "align--middle-center",
+              "text_color": "text-light",
+              "transparent": true,
+              "link_text": "Let's shop",
+              "link": "/collections/all",
+              "button_color": "btn--white",
+              "button_style": "hero__btn btn btn--large btn--outline caps"
+            }
+          },
+          "index-slideshow-1": {
+            "type": "image",
+            "settings": {
+              "bg_position": "center-center",
+              "overlay_opacity": 0,
+              "overlay_color": "#000000",
+              "title": "Broadcast theme",
+              "description": "Never going to let you down, never gonna run slow and desert you",
+              "flex_align": "align--middle-center",
+              "text_color": "text-light",
+              "transparent": true,
+              "link_text": "Let's roll",
+              "link": "/collections/all",
+              "button_color": "btn--white",
+              "button_style": "hero__btn btn btn--large btn--outline caps"
+            }
+          }
+        },
+        "block_order": [
+          "index-slideshow-0",
+          "index-slideshow-1"
+        ],
+        "settings": {
+          "autoplay": false,
+          "autoplay_speed": 8,
+          "height": "screen-height-three-quarters",
+          "show_dots": false
+        }
+      },
+      "index-collections-list": {
+        "type": "index-collections-list",
+        "blocks": {
+          "index-collections-list-0": {
+            "type": "collection",
+            "settings": {
+              "collection": "",
+              "title": ""
+            }
+          },
+          "index-collections-list-1": {
+            "type": "collection",
+            "settings": {
+              "collection": "",
+              "title": ""
+            }
+          },
+          "index-collections-list-2": {
+            "type": "collection",
+            "settings": {
+              "collection": "",
+              "title": ""
+            }
+          },
+          "index-collections-list-3": {
+            "type": "collection",
+            "settings": {
+              "collection": "",
+              "title": ""
+            }
+          }
+        },
+        "block_order": [
+          "index-collections-list-0",
+          "index-collections-list-1",
+          "index-collections-list-2",
+          "index-collections-list-3"
+        ],
+        "settings": {
+          "title": "Collection list",
+          "description": "",
+          "layout": "grid",
+          "aspect_ratio": 1,
+          "text_center": true,
+          "enable_slider": true
+        }
+      },
+      "index-background-video": {
+        "type": "index-background-video",
+        "custom_css": [
+          ".screen-height-three-quarters {height: 95vh !important; min-height: var(--three-quarters) !important;}"
+        ],
+        "settings": {
+          "hero_video_link": "https://www.youtube.com/watch?v=emFNOQEo3oU",
+          "enable_sound": false,
+          "image": "shopify://shop_images/SS26_HOMESCREEN_COVER.png",
+          "height": "screen-height-three-quarters",
+          "overlay_opacity": 0,
+          "overlay_color": "#000000",
+          "title": "",
+          "main_subheading": "",
+          "flex_align": "align--middle-center",
+          "text_color": "text-light",
+          "transparent": true,
+          "btn_text": "",
+          "btn_link": "/collections/all",
+          "button_color": "btn--white",
+          "button_style": "hero__btn btn btn--large btn--outline caps"
+        }
+      },
+      "index-rich-text": {
+        "type": "index-rich-text",
+        "disabled": true,
+        "settings": {
+          "subheading": "About Us",
+          "title": "Founded in 2010",
+          "text": "<p>Founded in 2010 and launched officially in 2012 by Qatari fashion designer Amna Al-Misned inspired by art, lifestyle, and culture.</p><p>Through the evolution of the abaya, TERZI blurs the line between a Qatari cultural garment and the global fashion world. </p><p><br/></p>",
+          "text_size": 2,
+          "text_columns": 2,
+          "align_text": "text-left",
+          "button_text": "Ready set go",
+          "button_url": "",
+          "button_color": "btn--neutral",
+          "button_style": "hero__btn btn btn--large btn--outline caps",
+          "height": "margin--medium",
+          "width": "wrapper",
+          "text_color": "text-dark",
+          "bg_color": "#ffffff"
+        }
+      },
+      "index-look": {
+        "type": "index-look",
+        "blocks": {
+          "index-look-0": {
+            "type": "product",
+            "settings": {
+              "product": "",
+              "bg_position": "left-center",
+              "position_x": 18,
+              "position_y": 50
+            }
+          }
+        },
+        "block_order": [
+          "index-look-0"
+        ],
+        "settings": {
+          "title": "Shop the look",
+          "section_bg": "#fafafa",
+          "dot_color": "#ffffff"
+        }
+      },
+      "index-products": {
+        "type": "index-products",
+        "disabled": true,
+        "settings": {
+          "featured_collection": "shop",
+          "layout": "slider",
+          "grid": 4,
+          "rows": 1,
+          "enable_reviews": false,
+          "title": "Featured Collection",
+          "description": "<p>Through the evolution of the abaya, TERZI blurs the line between a Qatari cultural garment and the global fashion world.</p>",
+          "link_text": "VIEW ALL",
+          "button_color": "btn--black",
+          "button_style": "hero__btn btn btn--large btn--outline caps",
+          "enable_slider": true
+        }
+      },
+      "index-blog": {
+        "type": "index-blog",
+        "settings": {
+          "blog_name": "",
+          "title": "Blog posts",
+          "grid": 4,
+          "rows": 1,
+          "aspect_ratio": 1,
+          "show_tags": false,
+          "show_author": false,
+          "show_date": false,
+          "show_button": true,
+          "overlay_opacity": 0,
+          "overlay_color": "#000000"
+        }
+      },
+      "index-newsletter": {
+        "type": "index-newsletter",
+        "settings": {
+          "title": "Newsletter",
+          "richtext": "<p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>",
+          "enable_name": false,
+          "width": "full",
+          "flex_align": "align--middle-left",
+          "text_color": "dark",
+          "height": "screen-height-one-third",
+          "overlay_opacity": 0,
+          "overlay_color": "#000000"
+        }
+      },
+      "page-about-1": {
+        "type": "page-about-1",
+        "blocks": {
+          "page-about-1-0": {
+            "type": "image",
+            "settings": {
+              "image": "shopify://shop_images/BRAND-page.jpg",
+              "bg_position": "center-center",
+              "overlay_opacity": 0,
+              "overlay_color": "#000000",
+              "title": "",
+              "description": "",
+              "flex_align": "align--middle-center",
+              "text_color": "text-light",
+              "transparent": true,
+              "link_text": "",
+              "link": "",
+              "button_color": "btn--white",
+              "button_style": "hero__btn btn btn--large btn--outline caps",
+              "video_link": ""
+            }
+          }
+        },
+        "block_order": [
+          "page-about-1-0"
+        ],
+        "settings": {
+          "height": "screen-height-two-thirds",
+          "padding": false,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "page-about-2": {
+        "type": "page-about-2",
+        "blocks": {
+          "page-about-2-1": {
+            "type": "text",
+            "settings": {
+              "subheading": "",
+              "title": "ABOUT",
+              "text": "<p>TRZI is a fashion brand that depicts a modern woman who is connected to her cultural roots. By focusing on the Qatari traditional attire, the brand began by designing and reimagining the abaya. The brand’s main mission is to offer the best quality for all through our collections, products, and services—making it a tailored experience.</p><p>We envision expanding through new product lines and services that represent the brand's identity and DNA. A recently set mission is to adopt ethical practices within the brand's production cycle and design with consciousness.</p><p>In 2019, we introduced a repair and redesign service to reduce waste and make our client's clothing live longer. In December 2020, we created a capsule collection showcased in the first exhibition by UNWASTED; we worked very closely by advising the executive team on ways that we, as designers and as a brand, can take part in promoting sustainability within the fashion industry.</p>",
+              "text_size": 1,
+              "text_columns": 1,
+              "align_text": "text-left",
+              "text_color": "text-dark",
+              "bg_color": "#ffffff",
+              "button_text": "",
+              "button_url": "",
+              "button_color": "btn--neutral",
+              "button_style": "hero__btn btn btn--large btn--outline caps"
+            }
+          }
+        },
+        "block_order": [
+          "page-about-2-1"
+        ],
+        "custom_css": [
+          ".text__standard.text-left {max-width: 670px; float: right;}",
+          "h2.h4.standard__heading {font-size: 23px !important; font-weight: 500; text-transform: uppercase; letter-spacing: 2px; color: #000; font-family: \"Benzin-SemiBold\" !important;}"
+        ],
+        "settings": {
+          "height": "image-height",
+          "padding": false,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "page-about-3": {
+        "type": "page-about-3",
+        "blocks": {
+          "page-about-3-0": {
+            "type": "text",
+            "settings": {
+              "subheading": "",
+              "title": "",
+              "text": "<p>Amna Ahmed Al-Misned is a fashion designer born and raised in Qatar. She founded TRZI in 2010, a brand inspired by women, art, lifestyle and culture. Amna found her growing interest in fashion when she designed and draped her first dress at the age of 15, and in 2017, received her BA in fashion design from Virginia Commonwealth University Qatar.  Today, as a designer, Amna is finding ways of self-expression through constant experimentation and conceptualization, while staying informed and aware of today's world.</p>",
+              "text_size": 1,
+              "text_columns": 1,
+              "align_text": "text-left",
+              "text_color": "text-dark",
+              "bg_color": "#ffffff",
+              "button_text": "",
+              "button_url": "",
+              "button_color": "btn--neutral",
+              "button_style": "hero__btn btn btn--large btn--outline caps"
+            }
+          }
+        },
+        "block_order": [
+          "page-about-3-0"
+        ],
+        "custom_css": [
+          ".text__standard.text-left {max-width: 670px; float: left;}",
+          ".brick__block__text.text-dark {padding: 70px 50px;}"
+        ],
+        "settings": {
+          "height": "image-height",
+          "padding": false,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "page-about-4": {
+        "type": "page-about-4",
+        "blocks": {
+          "d35431cd-360f-4a0d-840c-498dfac1810e": {
+            "type": "image",
+            "settings": {
+              "image": "shopify://shop_images/SPACE2.jpg",
+              "bg_position": "center-center",
+              "overlay_opacity": 0,
+              "overlay_color": "#000000",
+              "title": "",
+              "description": "",
+              "flex_align": "align--middle-center",
+              "text_color": "text-light",
+              "transparent": true,
+              "link_text": "",
+              "link": "",
+              "button_color": "btn--white",
+              "button_style": "hero__btn btn btn--large btn--outline caps",
+              "video_link": ""
+            }
+          }
+        },
+        "block_order": [
+          "d35431cd-360f-4a0d-840c-498dfac1810e"
+        ],
+        "custom_css": [],
+        "settings": {
+          "height": "screen-height-two-thirds",
+          "padding": false,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "page-about-5": {
+        "type": "page-about-5",
+        "blocks": {
+          "40ce5fae-3587-45c7-acd1-d8a60a4233a9": {
+            "type": "text",
+            "settings": {
+              "subheading": "",
+              "title": "",
+              "text": "<p>TRZI is transforming the retail landscape by creating a multi-faceted concept store/atelier that serves as more than just a place to shop; it acts as a workshop for its skilled tailors, a hub for distribution, and a community space for its customers. </p><p>This new flagship store is strategically located in Downtown Msheireb, Doha, blending retail and craftsmanship with a focus on exceptional service and community engagement. This location embodies TRZI's brand values, aesthetics, and DNA. </p><p>TRZI is establishing itself as a one-stop destination for a tailored experience. The space offers the brand’s collections and products, while creating a platform to showcase local and international creatives through collaborating with artists and designers that resonate with the brand's purpose and culture. </p><p>In addition to this, the versatility of the space mirrors a blank canvas - it can be altered depending on the season or collaboration. TRZI is a place that combines an atelier and showroom divided by a glass wall that allows visitors to experience the craftsmanship to the final tailored product. </p>",
+              "text_size": 1,
+              "text_columns": 1,
+              "align_text": "text-left",
+              "text_color": "text-dark",
+              "bg_color": "#ffffff",
+              "button_text": "",
+              "button_url": "",
+              "button_color": "btn--neutral",
+              "button_style": "hero__btn btn btn--large btn--outline caps"
+            }
+          }
+        },
+        "block_order": [
+          "40ce5fae-3587-45c7-acd1-d8a60a4233a9"
+        ],
+        "custom_css": [
+          ".text__standard.text-left {max-width: 670px; float: right;}"
+        ],
+        "settings": {
+          "height": "image-height",
+          "padding": false,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "page-about-6": {
+        "type": "page-about-6",
+        "blocks": {
+          "bfe4b308-26fd-4cc7-9b6f-c4ec4f857127": {
+            "type": "image",
+            "settings": {
+              "image": "shopify://shop_images/SPACE1.jpg",
+              "bg_position": "center-center",
+              "overlay_opacity": 0,
+              "overlay_color": "#000000",
+              "title": "",
+              "description": "",
+              "flex_align": "align--middle-center",
+              "text_color": "text-light",
+              "transparent": true,
+              "link_text": "",
+              "link": "",
+              "button_color": "btn--white",
+              "button_style": "hero__btn btn btn--large btn--outline caps",
+              "video_link": ""
+            }
+          }
+        },
+        "block_order": [
+          "bfe4b308-26fd-4cc7-9b6f-c4ec4f857127"
+        ],
+        "settings": {
+          "height": "screen-height-two-thirds",
+          "padding": false,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "product-accordion-1": {
+        "type": "product-accordion-1",
+        "blocks": {
+          "product-accordion-1-0": {
+            "type": "text",
+            "settings": {
+              "title": "Frequently asked question",
+              "text": "<p>Use this to answer some common questions you hear from your customers. You could discuss product details, size fit, shipping policies, or anything you think would help merchants make an informed decision about your products. This section will appear across all products.</p>"
+            }
+          },
+          "product-accordion-1-1": {
+            "type": "text",
+            "settings": {
+              "title": "Frequently asked question",
+              "text": "<p>Use this to answer some common questions you hear from your customers. You could discuss product details, size fit, shipping policies, or anything you think would help merchants make an informed decision about your products. This section will appear across all products.</p>"
+            }
+          },
+          "product-accordion-1-2": {
+            "type": "text",
+            "settings": {
+              "title": "Frequently asked question",
+              "text": "<p>Use this to answer some common questions you hear from your customers. You could discuss product details, size fit, shipping policies, or anything you think would help merchants make an informed decision about your products. This section will appear across all products.</p>"
+            }
+          },
+          "product-accordion-1-3": {
+            "type": "text",
+            "settings": {
+              "title": "Frequently asked question",
+              "text": "<p>Use this to answer some common questions you hear from your customers. You could discuss product details, size fit, shipping policies, or anything you think would help merchants make an informed decision about your products. This section will appear across all products.</p>"
+            }
+          }
+        },
+        "block_order": [
+          "product-accordion-1-0",
+          "product-accordion-1-1",
+          "product-accordion-1-2",
+          "product-accordion-1-3"
+        ],
+        "settings": {
+          "title": "FAQ",
+          "enable": false
+        }
+      },
+      "product-accordion-2": {
+        "type": "product-accordion-2",
+        "blocks": {
+          "product-accordion-2-0": {
+            "type": "icon",
+            "settings": {
+              "icon_name": "icon-send",
+              "icon_color": "#aaaaaa",
+              "title": "Fast shipping",
+              "text": "<p>Use this to answer some common questions you hear from your customers. You could discuss product details, size fit, shipping policies, or anything you think would help merchants make an informed decision about your products. This section will appear across all products.</p>"
+            }
+          },
+          "product-accordion-2-1": {
+            "type": "icon",
+            "settings": {
+              "icon_name": "icon-truck",
+              "icon_color": "#aaaaaa",
+              "title": "Order tracking",
+              "text": "<p>Use this to answer some common questions you hear from your customers. You could discuss product details, size fit, shipping policies, or anything you think would help merchants make an informed decision about your products. This section will appear across all products.</p>"
+            }
+          },
+          "product-accordion-2-2": {
+            "type": "icon",
+            "settings": {
+              "icon_name": "icon-chat",
+              "icon_color": "#aaaaaa",
+              "title": "Get in touch",
+              "text": "<p>Use this to answer some common questions you hear from your customers. You could discuss product details, size fit, shipping policies, or anything you think would help merchants make an informed decision about your products. This section will appear across all products.</p>"
+            }
+          }
+        },
+        "block_order": [
+          "product-accordion-2-0",
+          "product-accordion-2-1",
+          "product-accordion-2-2"
+        ],
+        "settings": {
+          "title": "Shipping",
+          "enable": false
+        }
+      },
+      "product-accordion-3": {
+        "type": "product-accordion-3",
+        "blocks": {
+          "product-accordion-3-0": {
+            "type": "image",
+            "settings": {
+              "title": "Image heading",
+              "text": "<p>Use this to answer some common questions you hear from your customers. You could discuss product details, size fit, shipping policies, or anything you think would help merchants make an informed decision about your products. This section will appear across all products.</p>",
+              "aspect_ratio": 0.6
+            }
+          },
+          "product-accordion-3-1": {
+            "type": "image",
+            "settings": {
+              "title": "Image heading",
+              "text": "<p>Use this to answer some common questions you hear from your customers. You could discuss product details, size fit, shipping policies, or anything you think would help merchants make an informed decision about your products. This section will appear across all products.</p>",
+              "aspect_ratio": 0.6
+            }
+          },
+          "product-accordion-3-2": {
+            "type": "image",
+            "settings": {
+              "title": "Image heading",
+              "text": "<p>Use this to answer some common questions you hear from your customers. You could discuss product details, size fit, shipping policies, or anything you think would help merchants make an informed decision about your products. This section will appear across all products.</p>",
+              "aspect_ratio": 0.6
+            }
+          }
+        },
+        "block_order": [
+          "product-accordion-3-0",
+          "product-accordion-3-1",
+          "product-accordion-3-2"
+        ],
+        "settings": {
+          "title": "About us",
+          "enable": false
+        }
+      },
+      "related": {
+        "type": "related",
+        "settings": {
+          "related_products_enable": false,
+          "limit": 4,
+          "product_recommendations_heading": "Related products",
+          "show_recently_viewed": true,
+          "product_recently_limit": 4,
+          "product_recently_heading": "Recently viewed"
+        }
+      },
+      "collection": {
+        "type": "collection",
+        "settings": {
+          "enable_sort": true,
+          "filter_mode": "hidden",
+          "show_title": true,
+          "show_description": true,
+          "text_color": "text-dark",
+          "flex_align": "align--middle-center",
+          "transparent": false,
+          "show_image": false,
+          "banner_layout": "overlay",
+          "height": "screen-height-one-third",
+          "overlay_opacity": 0,
+          "overlay_color": "#323433",
+          "grid": 4,
+          "product_limit": 28,
+          "enable_reviews": false,
+          "show_featured_image": false,
+          "featured_heading": "Featured link",
+          "featured_text": "<p>Promote products or collections</p><p></p>",
+          "featured_button_text": "Learn more",
+          "featured_button_link": "",
+          "featured_color_text": "#ffffff",
+          "featured_color_overlay": "#323433",
+          "featured_overlay_opacity": 10
+        }
+      },
+      "list-collections": {
+        "type": "list-collections",
+        "blocks": {
+          "2208da9d-558a-49c9-add8-18060a784e4a": {
+            "type": "collection",
+            "disabled": true,
+            "settings": {
+              "collection": "",
+              "collection_name": ""
+            }
+          },
+          "dbc34240-84fa-4ac5-aeca-b125a1744d77": {
+            "type": "collection",
+            "settings": {
+              "collection": "abayas",
+              "collection_name": ""
+            }
+          },
+          "cde18b6d-202e-45a5-8df6-0b4b6a4f1733": {
+            "type": "collection",
+            "disabled": true,
+            "settings": {
+              "collection": "fw21-22",
+              "collection_name": ""
+            }
+          },
+          "2f72c8c1-d117-41c8-88d2-6ea1477c2291": {
+            "type": "collection",
+            "settings": {
+              "collection": "fw20-21",
+              "collection_name": ""
+            }
+          },
+          "2b7e14f9-0eee-417f-ab34-28f41b7572a1": {
+            "type": "collection",
+            "settings": {
+              "collection": "capsule-21",
+              "collection_name": ""
+            }
+          },
+          "95adc7d7-ebc2-46d4-b88d-2bd7b8ab4f4e": {
+            "type": "collection",
+            "settings": {
+              "collection": "spring-summer-2021",
+              "collection_name": ""
+            }
+          },
+          "ccddb5da-facf-4229-b949-b69703f6930a": {
+            "type": "collection",
+            "settings": {
+              "collection": "ss20",
+              "collection_name": ""
+            }
+          },
+          "bf242d07-a0bc-4c4e-9846-9092445612da": {
+            "type": "collection",
+            "settings": {
+              "collection": "fw19-20",
+              "collection_name": ""
+            }
+          },
+          "a329a6c8-d7e9-4b8d-bfce-6191bdbcee11": {
+            "type": "collection",
+            "settings": {
+              "collection": "ss19",
+              "collection_name": ""
+            }
+          }
+        },
+        "block_order": [
+          "2208da9d-558a-49c9-add8-18060a784e4a",
+          "dbc34240-84fa-4ac5-aeca-b125a1744d77",
+          "cde18b6d-202e-45a5-8df6-0b4b6a4f1733",
+          "2f72c8c1-d117-41c8-88d2-6ea1477c2291",
+          "2b7e14f9-0eee-417f-ab34-28f41b7572a1",
+          "95adc7d7-ebc2-46d4-b88d-2bd7b8ab4f4e",
+          "ccddb5da-facf-4229-b949-b69703f6930a",
+          "bf242d07-a0bc-4c4e-9846-9092445612da",
+          "a329a6c8-d7e9-4b8d-bfce-6191bdbcee11"
+        ],
+        "settings": {
+          "display_type": "selected",
+          "title": "Collections",
+          "grid": 4,
+          "rows": 1,
+          "enable_reviews": false,
+          "enable_slider": true
+        }
+      },
+      "page-contact-1": {
+        "type": "page-contact-1",
+        "blocks": {
+          "dc47b2e5-62df-4972-af16-1bbfbbaefcfa": {
+            "type": "text",
+            "settings": {
+              "subheading": "",
+              "title": "Contact Us",
+              "text": "<p>Msheireb Downtown Doha,<br/>Doha Design District,<br/>Doha, Qatar</p><p><a href=\"tel:+974 66777595\" title=\"tel:+974 66777595\">+974 66777595</a><a href=\"tel:+97466777595\" title=\"tel:+97466777595\"><br/></a><a href=\"mailto:customercare@trziofficial.com\" title=\"mailto:customercare@trziofficial.com\">customercare@trziofficial.com</a><br/><a href=\"mailto:info@trziofficial.com\" title=\"mailto:info@trziofficial.com\">info@trziofficial.com<br/><br/></a>Saturday to Thursday: 10am - 8pm<br/>Friday: Closed</p>",
+              "text_size": 2,
+              "text_columns": 1,
+              "align_text": "text-center",
+              "text_color": "text-dark",
+              "bg_color": "#ffffff",
+              "button_text": "",
+              "button_url": "",
+              "button_color": "btn--neutral",
+              "button_style": "hero__btn btn btn--large btn--outline caps"
+            }
+          }
+        },
+        "block_order": [
+          "dc47b2e5-62df-4972-af16-1bbfbbaefcfa"
+        ],
+        "custom_css": [
+          "h2.h4.standard__heading {text-transform: uppercase;}",
+          ".brick__block__text.text-dark {padding-top: 65px !important; min-height: auto !important; padding-bottom: 0 !important;}"
+        ],
+        "settings": {
+          "height": "image-height",
+          "padding": false,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "page-contact-2": {
+        "type": "page-contact-2",
+        "blocks": {
+          "page-contact-2-0": {
+            "type": "image",
+            "settings": {
+              "image": "shopify://shop_images/stockists-image.jpg",
+              "bg_position": "center-center",
+              "overlay_opacity": 0,
+              "overlay_color": "#000000",
+              "title": "",
+              "heading": "",
+              "flex_align": "align--middle-center",
+              "text_color": "text-light",
+              "transparent": true,
+              "link_text": "",
+              "button_color": "btn--white",
+              "button_style": "hero__btn btn btn--large btn--outline caps",
+              "video_link": ""
+            }
+          },
+          "page-contact-2-1": {
+            "type": "text",
+            "settings": {
+              "subheading": "",
+              "title": "Our Stockists",
+              "text": "<p></p><p><strong>PALAZZO NERO</strong></p><p></p><p>ALHAZM MALL</p><p>DOHA, QATAR</p><p></p><p><strong>TEXTURE BOUTIQUE</strong></p><p>DOHA, QATAR</p><p></p><p><strong>GALARIES LAFAYETTE </strong></p><p>DOHA, QATAR</p>",
+              "text_size": 2,
+              "text_columns": 1,
+              "align_text": "text-center",
+              "text_color": "text-dark",
+              "bg_color": "#ffffff",
+              "button_text": "",
+              "button_color": "btn--neutral",
+              "button_style": "hero__btn btn btn--large btn--outline caps"
+            }
+          }
+        },
+        "block_order": [
+          "page-contact-2-0",
+          "page-contact-2-1"
+        ],
+        "settings": {
+          "height": "screen-height-two-thirds",
+          "padding": false,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "page-contact-3": {
+        "type": "page-contact-3",
+        "blocks": {
+          "page-contact-3-0": {
+            "type": "image",
+            "settings": {
+              "image": "shopify://shop_images/about-img1.jpg",
+              "bg_position": "center-center",
+              "overlay_opacity": 0,
+              "overlay_color": "#000000",
+              "title": "",
+              "heading": "Tell your brand's story through images.",
+              "flex_align": "align--middle-center",
+              "text_color": "text-light",
+              "transparent": true,
+              "link_text": "View products",
+              "button_color": "btn--white",
+              "button_style": "hero__btn btn btn--large btn--outline caps",
+              "video_link": ""
+            }
+          },
+          "page-contact-3-1": {
+            "type": "text",
+            "settings": {
+              "subheading": "",
+              "title": "Send us a message",
+              "text": "<p>1</p>",
+              "text_size": 2,
+              "text_columns": 1,
+              "align_text": "text-left",
+              "text_color": "text-dark",
+              "bg_color": "#ffffff",
+              "button_text": "",
+              "button_color": "btn--neutral",
+              "button_style": "hero__btn btn btn--large btn--outline caps"
+            }
+          }
+        },
+        "block_order": [
+          "page-contact-3-0",
+          "page-contact-3-1"
+        ],
+        "settings": {
+          "height": "screen-height-two-thirds",
+          "padding": true,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "page-story-1": {
+        "type": "page-story-1",
+        "blocks": {
+          "page-story-1-0": {
+            "type": "image",
+            "settings": {
+              "bg_position": "center-center",
+              "overlay_opacity": 0,
+              "overlay_color": "#000",
+              "title": "Our Story",
+              "description": "",
+              "flex_align": "align--middle-center",
+              "text_color": "text-light",
+              "transparent": true,
+              "link_text": "",
+              "link": "",
+              "button_color": "btn--white",
+              "button_style": "hero__btn btn btn--large btn--outline caps",
+              "video_link": ""
+            }
+          }
+        },
+        "block_order": [
+          "page-story-1-0"
+        ],
+        "settings": {
+          "height": "screen-height-one-half",
+          "padding": false,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "page-story-2": {
+        "type": "page-story-2",
+        "blocks": {
+          "page-story-2-0": {
+            "type": "text",
+            "settings": {
+              "subheading": "Introducing",
+              "title": "Text block",
+              "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>",
+              "text_size": 2,
+              "text_columns": 1,
+              "align_text": "text-left",
+              "text_color": "text-dark",
+              "bg_color": "#ffffff",
+              "button_text": "",
+              "button_url": "",
+              "button_color": "btn--neutral",
+              "button_style": "hero__btn btn btn--large btn--outline caps"
+            }
+          }
+        },
+        "block_order": [
+          "page-story-2-0"
+        ],
+        "settings": {
+          "height": "screen-height-one-half",
+          "padding": false,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "page-story-3": {
+        "type": "page-story-3",
+        "blocks": {
+          "page-story-3-0": {
+            "type": "image",
+            "settings": {
+              "bg_position": "center-center",
+              "overlay_opacity": 0,
+              "overlay_color": "#000",
+              "title": "How it started",
+              "description": "",
+              "flex_align": "align--middle-center",
+              "text_color": "text-light",
+              "transparent": true,
+              "link_text": "",
+              "link": "",
+              "button_color": "btn--white",
+              "button_style": "hero__btn btn btn--large btn--outline caps",
+              "video_link": ""
+            }
+          },
+          "page-story-3-1": {
+            "type": "image",
+            "settings": {
+              "bg_position": "center-center",
+              "overlay_opacity": 0,
+              "overlay_color": "#000",
+              "title": "How it's going",
+              "description": "",
+              "flex_align": "align--middle-center",
+              "text_color": "text-light",
+              "transparent": true,
+              "link_text": "",
+              "link": "",
+              "button_color": "btn--white",
+              "button_style": "hero__btn btn btn--large btn--outline caps",
+              "video_link": ""
+            }
+          }
+        },
+        "block_order": [
+          "page-story-3-0",
+          "page-story-3-1"
+        ],
+        "settings": {
+          "height": "screen-height-one-half",
+          "padding": false,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "page-story-4": {
+        "type": "page-story-4",
+        "blocks": {
+          "page-story-4-0": {
+            "type": "text",
+            "settings": {
+              "subheading": "Introducing",
+              "title": "Text block",
+              "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>",
+              "text_size": 2,
+              "text_columns": 1,
+              "align_text": "text-left",
+              "text_color": "text-dark",
+              "bg_color": "#ffffff",
+              "button_text": "",
+              "button_url": "",
+              "button_color": "btn--neutral",
+              "button_style": "hero__btn btn btn--large btn--outline caps"
+            }
+          }
+        },
+        "block_order": [
+          "page-story-4-0"
+        ],
+        "settings": {
+          "height": "screen-height-one-half",
+          "padding": false,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "page-story-5": {
+        "type": "page-story-5",
+        "blocks": {
+          "page-story-5-0": {
+            "type": "text",
+            "settings": {
+              "subheading": "Introducing",
+              "title": "Text block",
+              "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>",
+              "text_size": 2,
+              "text_columns": 1,
+              "align_text": "text-left",
+              "text_color": "text-dark",
+              "bg_color": "#ffffff",
+              "button_text": "",
+              "button_url": "",
+              "button_color": "btn--neutral",
+              "button_style": "hero__btn btn btn--large btn--outline caps"
+            }
+          },
+          "page-story-5-1": {
+            "type": "image",
+            "settings": {
+              "bg_position": "center-center",
+              "overlay_opacity": 0,
+              "overlay_color": "#000",
+              "title": "Image with text",
+              "description": "Tell your brand's story through images.",
+              "flex_align": "align--middle-center",
+              "text_color": "text-light",
+              "transparent": true,
+              "link_text": "",
+              "link": "",
+              "button_color": "btn--white",
+              "button_style": "hero__btn btn btn--large btn--outline caps",
+              "video_link": ""
+            }
+          }
+        },
+        "block_order": [
+          "page-story-5-0",
+          "page-story-5-1"
+        ],
+        "settings": {
+          "height": "screen-height-one-half",
+          "padding": false,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "page-story-6": {
+        "type": "page-story-6",
+        "blocks": {
+          "page-story-6-0": {
+            "type": "newsletter",
+            "settings": {
+              "title": "Newsletter",
+              "heading": "Sign up",
+              "text": "<p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>",
+              "text_size": 2,
+              "text_columns": 1,
+              "align_text": "text-left",
+              "text_color": "text-dark",
+              "bg_color": "#ffffff",
+              "enable_name": false
+            }
+          }
+        },
+        "block_order": [
+          "page-story-6-0"
+        ],
+        "settings": {
+          "height": "screen-height-one-half",
+          "padding": false,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "page-services-2": {
+        "type": "page-services-2",
+        "blocks": {
+          "page-services-2-1": {
+            "type": "text",
+            "settings": {
+              "subheading": "",
+              "title": "REPAIR / REDESIGN / UP-CYCLE",
+              "text": "<div class=\"ser-height\">\n<p>OWN A TRZI PIECE THAT IS DAMAGED? WE'LL REPAIR IT </p>\n<p>OWN A TRZI PIECE THAT IS OLD? WE'LL UP-CYCLE IT</p>\n\n<p class=\"services_sub\">HOW IT WORKS:</p>\n<ol>\n<li>Book a collection for your damaged/old TRZI piece</li>\n<li>We inspect &amp; suggest ways we can repair/up-cycle it</li>\n<li>Get your feedback</li>\n<li>Schedule a return</li>\n</ol>\n</div>\n\n<p class=\"tnc\">*TERMS AND CONDITIONS APPLY.</p>",
+              "text_size": 1,
+              "text_columns": 1,
+              "align_text": "text-left",
+              "text_color": "text-dark",
+              "bg_color": "#f6f5f3",
+              "button_text": "Book Now",
+              "button_url": "",
+              "button_color": "btn--neutral",
+              "button_style": "hero__btn btn btn--input btn--outline caps"
+            }
+          }
+        },
+        "block_order": [
+          "page-services-2-1"
+        ],
+        "custom_css": [],
+        "settings": {
+          "height": "image-height",
+          "padding": true,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "page-services-3": {
+        "type": "page-services-3",
+        "blocks": {
+          "page-services-3-1": {
+            "type": "text",
+            "settings": {
+              "subheading": "",
+              "title": "PRIVATE HOME VIEWING",
+              "text": "<div class=\"ser-height\">\n<p>VIEW OUR COLLECTIONS IN THE COMFORT OF YOUR HOME</p>\n\n<p class=\"hideMob\" style=\"visibility:hidden;\">VIEW OUR COLLECTIONS IN THE COMFORT OF YOUR HOME</p>\n\n<p class=\"services_sub\">HOW IT WORKS:</p>\n<ol>\n<li>Book an appointment</li>\n<li>Get a confirmation from our team</li>\n<li>Enjoy your private viewing</li>\n<liclass style=\"visibility:hidden;\">\n\n</liclass>\n</ol>\n</div>\n\n<p class=\"tnc\">*TERMS AND CONDITIONS APPLY.</p>",
+              "text_size": 2,
+              "text_columns": 1,
+              "align_text": "text-left",
+              "text_color": "text-dark",
+              "bg_color": "#f6f5f3",
+              "button_text": "BOOK NOW",
+              "button_url": "",
+              "button_color": "btn--neutral",
+              "button_style": "hero__btn btn btn--input btn--outline caps"
+            }
+          }
+        },
+        "block_order": [
+          "page-services-3-1"
+        ],
+        "custom_css": [
+          ".brick__block__text__inner h2 {font-size: 18px !important;}",
+          ".brick__block {max-width: 1300px; margin: 0 auto;}"
+        ],
+        "settings": {
+          "height": "image-height",
+          "padding": true,
+          "borders": false,
+          "wrapper": false
+        }
+      },
+      "0b532c39-bb55-4416-a2bf-5e36f71c6179": {
+        "type": "index-products",
+        "disabled": true,
+        "custom_css": [
+          ".grid__heading-holder {display: none !important;}",
+          ".layout--slider > .grid__heading-holder + * {max-width: 100% !important;}",
+          ".product-grid--slider .product-item {padding-bottom: 0; width: 25% !important;}",
+          "section.index-products.layout--slider {margin-top: 0;}",
+          ".product-information {display: none;}"
+        ],
+        "settings": {
+          "featured_collection": "abayas",
+          "layout": "slider",
+          "grid": 4,
+          "rows": 1,
+          "enable_reviews": false,
+          "title": "SHOP THE LATEST COLLECTION",
+          "description": "",
+          "link_text": "",
+          "button_color": "btn--black",
+          "button_style": "hero__btn btn btn--input btn--outline caps",
+          "enable_slider": true
+        }
+      },
+      "c32c07e6-dedb-4b66-99be-408ca02e8698": {
+        "type": "custom-html",
+        "disabled": true,
+        "custom_css": [
+          "h3.lat-col {font-size: 25px;}",
+          ".custom-html-section--padding {padding-top: 15px; padding-bottom: 8px;}"
+        ],
+        "settings": {
+          "html": "<h3 class=\"lat-col\" style=\"text-align:center;color:#000;\">SHOP THE LATEST COLLECTION</h3>",
+          "show_padding": true
+        }
+      },
+      "blog": {
+        "type": "blog",
+        "settings": {
+          "show_tag_nav": false,
+          "show_rss": false,
+          "grid": 3,
+          "rows": 4,
+          "show_author": false,
+          "show_date": false,
+          "show_button": true,
+          "show_comments": false,
+          "show_tags": false
+        }
+      },
+      "article": {
+        "type": "article",
+        "settings": {
+          "bg_position": "center-center",
+          "image_height": "screen-height-one-third",
+          "meta": true,
+          "tags": false,
+          "social": true,
+          "arrows": false,
+          "tag_nav_enable": false,
+          "blog_linklist": "",
+          "recent": false,
+          "sidebar_products": false,
+          "pinterest": false
+        }
+      },
+      "collection-cs": {
+        "type": "collection-cs",
+        "settings": {
+          "enable_sort": false,
+          "filter_mode": "tag",
+          "show_title": true,
+          "show_description": true,
+          "text_color": "text-dark",
+          "flex_align": "align--middle-left",
+          "transparent": false,
+          "show_image": true,
+          "banner_layout": "overlay",
+          "height": "screen-height-one-third",
+          "overlay_opacity": 0,
+          "overlay_color": "#000",
+          "grid": 4,
+          "product_limit": 36,
+          "enable_reviews": false,
+          "show_featured_image": false,
+          "featured_heading": "Featured link",
+          "featured_text": "<p>Promote products or collections<p>",
+          "featured_button_text": "Learn more",
+          "featured_button_link": "",
+          "featured_color_text": "#ffffff",
+          "featured_color_overlay": "#222222",
+          "featured_overlay_opacity": 10
+        }
+      },
+      "page-services-4": {
+        "type": "page-services-4",
+        "blocks": {
+          "page-services-4-1": {
+            "type": "text",
+            "settings": {
+              "subheading": "",
+              "title": "DEFINE YOUR ARCHETYPE",
+              "text": "<div class=\"ser-height\">\n<p>A complimentary one-to-one experience designed to understand your lifestyle, way of dressing, and the details that matter to you in an abaya.</p>\n\n<p class=\"services_sub\">HOW IT WORKS:</p>\n<ol>\n<li>Book an appointment at a time that suits you</li>\n<li>Meet with our designer at our showroom to define your archetype</li>\n<li>Receive your archetype guide</li>\n</ol>\n</div>\n\n<p class=\"tnc\">*TERMS AND CONDITIONS APPLY.</p>",
+              "text_size": 1,
+              "text_columns": 1,
+              "align_text": "text-left",
+              "text_color": "text-dark",
+              "bg_color": "#f6f5f3",
+              "button_text": "BOOK NOW",
+              "button_url": "",
+              "button_color": "btn--neutral",
+              "button_style": "hero__btn btn btn--input btn--outline caps",
+              "calendly_url": "https://calendly.com/trziofficial/private-viewing-clone"
+            }
+          }
+        },
+        "block_order": [
+          "page-services-4-1"
+        ],
+        "custom_css": [
+          ".brick__block__text__inner h2 {font-size: 18px !important;}"
+        ],
+        "settings": {
+          "height": "image-height",
+          "padding": true,
+          "borders": false,
+          "wrapper": false
+        }
+      }
+    },
+    "content_for_index": [
+      "index-background-video",
+      "c32c07e6-dedb-4b66-99be-408ca02e8698",
+      "0b532c39-bb55-4416-a2bf-5e36f71c6179"
+    ],
+    "blocks": {
+      "3188416721648828243": {
+        "type": "shopify://apps/g-translate/blocks/flags_code/408a74ac-f92d-43cf-a1b1-a044341e66bd",
+        "disabled": true,
+        "settings": {
+          "horizontal_position": "left",
+          "vertical_position": "bottom",
+          "native_language_names": true,
+          "flag_size": "32",
+          "flag_style": "2d",
+          "wrapper_selector": "",
+          "custom_css": ""
+        }
+      },
+      "17815724188505846297": {
+        "type": "shopify://apps/g-translate/blocks/flags_name/408a74ac-f92d-43cf-a1b1-a044341e66bd",
+        "disabled": true,
+        "settings": {
+          "horizontal_position": "left",
+          "vertical_position": "bottom",
+          "native_language_names": true,
+          "flag_size": "32",
+          "flag_style": "2d",
+          "wrapper_selector": "",
+          "custom_css": ""
+        }
+      },
+      "14631529263461341981": {
+        "type": "shopify://apps/g-translate/blocks/flags_dropdown/408a74ac-f92d-43cf-a1b1-a044341e66bd",
+        "disabled": true,
+        "settings": {
+          "horizontal_position": "left",
+          "vertical_position": "bottom",
+          "native_language_names": true,
+          "add_new_line": true,
+          "flag_size": "32",
+          "flag_style": "2d",
+          "wrapper_selector": "",
+          "custom_css": ""
+        }
+      },
+      "11354984448963461329": {
+        "type": "shopify://apps/g-translate/blocks/dropdown_with_flags/408a74ac-f92d-43cf-a1b1-a044341e66bd",
+        "disabled": true,
+        "settings": {
+          "horizontal_position": "left",
+          "vertical_position": "bottom",
+          "open_direction": "bottom",
+          "native_language_names": true,
+          "flag_size": "24",
+          "flag_style": "2d",
+          "switcher_text_color": "#ffffff",
+          "switcher_arrow_color": "#f6f5f3",
+          "switcher_border_color": "#505050",
+          "switcher_background_color": "#414d4e",
+          "switcher_background_shadow_color": "rgba(0,0,0,0)",
+          "switcher_background_hover_color": "#414d4e",
+          "dropdown_text_color": "#000000",
+          "dropdown_hover_color": "#ffffff",
+          "dropdown_background_color": "#eeeeee",
+          "wrapper_selector": "",
+          "custom_css": ""
+        }
+      },
+      "10008203421340698720": {
+        "type": "shopify://apps/g-translate/blocks/dropdown/408a74ac-f92d-43cf-a1b1-a044341e66bd",
+        "disabled": true,
+        "settings": {
+          "horizontal_position": "left",
+          "vertical_position": "bottom",
+          "select_language_label": "Select Language",
+          "native_language_names": true,
+          "wrapper_selector": "",
+          "custom_css": ""
+        }
+      },
+      "3720565183479497137": {
+        "type": "shopify://apps/globo-product-options-variant/blocks/app-embed-block/fdc9fad5-1a0f-4bd4-9c8a-1af6a6eef6b8",
+        "disabled": false,
+        "settings": {}
+      },
+      "5946647744298494267": {
+        "type": "shopify://apps/wishlist-plus/blocks/wishlist-app-embed/80c3b1fc-3a8f-407e-8367-ffdeebb8b612",
+        "disabled": false,
+        "settings": {}
+      },
+      "6544724514127332554": {
+        "type": "shopify://apps/go-gift-cards/blocks/app-embed/3676fc08-8fa0-4857-baf6-8c6e28f899dc",
+        "disabled": false,
+        "settings": {}
+      }
+    }
+  },
+  "presets": {
+    "Clean": {
+      "text_color": "#545454",
+      "bg_color": "#ffffff",
+      "secondary_bg_color": "#F7F7F7",
+      "accent_bright": "#AB8C52",
+      "accent_secondary": "#8191a4",
+      "site_border_color": "#F0F0F0",
+      "link_color": "#545454",
+      "link_hover_color": "#AB8C52",
+      "header_bg": "#ffffff",
+      "header_link": "#545454",
+      "header_link_hover": "#AB8C52",
+      "menu_bg_color": "#ffffff",
+      "menu_border_color": "#F0F0F0",
+      "menu_link_color": "#545454",
+      "menu_link_hover_color": "#AB8C52",
+      "submenu_bg_color": "#ffffff",
+      "submenu_link_color": "#545454",
+      "submenu_link_hover_color": "#AB8C52",
+      "menu_transparent_color": "#ffffff",
+      "footer_bg": "#f6f6f6",
+      "footer_border": "#dddddd",
+      "footer_text": "#545454",
+      "footer_link": "#545454",
+      "footer_link_hover": "#AB8C52",
+      "type_heading_font": "poppins_n5",
+      "type_heading_size": 100,
+      "type_base_font": "poppins_n4",
+      "type_body_size": 100,
+      "animations_enable": true,
+      "image_hover_enable": true,
+      "sale_tags_enable": true,
+      "sale_background_color": "#be563f",
+      "sale_text_color": "#ffffff",
+      "checkout_logo_position": "left",
+      "checkout_logo_size": "medium",
+      "checkout_body_background_color": "#fff",
+      "checkout_input_background_color_mode": "white",
+      "checkout_sidebar_background_color": "#fafafa",
+      "checkout_heading_font": "Open Sans",
+      "checkout_body_font": "Open Sans",
+      "checkout_accent_color": "#c5aa76",
+      "checkout_button_color": "#c5aa76",
+      "checkout_error_color": "#c85c42",
+      "sections": {
+        "header": {
+          "type": "header",
+          "settings": {}
+        },
+        "announcement": {
+          "type": "announcement",
+          "settings": {
+            "enable": true,
+            "message": "Broadcast Theme",
+            "more": "Sell with style"
+          }
+        },
+        "footer": {
+          "type": "footer",
+          "blocks": {
+            "footer-0": {
+              "type": "linklist",
+              "settings": {
+                "linklist": "main-menu"
+              }
+            },
+            "footer-1": {
+              "type": "social",
+              "settings": {
+                "title": "Social",
+                "richtext": "<p>Stay current with updates from our social channels.</p>"
+              }
+            },
+            "footer-2": {
+              "type": "newsletter",
+              "settings": {
+                "richtext": "<p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>",
+                "enable_name": false
+              }
+            }
+          },
+          "block_order": [
+            "footer-0",
+            "footer-1",
+            "footer-2"
+          ],
+          "settings": {
+            "footer_payment_enable": false
+          }
+        },
+        "popups": {
+          "type": "popups",
+          "blocks": {
+            "popups-0": {
+              "type": "cookie",
+              "settings": {
+                "show_cookies_popup": true
+              }
+            }
+          },
+          "block_order": [
+            "popups-0"
+          ],
+          "settings": {}
+        },
+        "product": {
+          "type": "product",
+          "blocks": {
+            "product-tab-1": {
+              "type": "tab_richtext",
+              "settings": {
+                "title": "Upsell tags",
+                "raw_content": "<p>Tag this product with an <em>_upsell</em> tag to show an upsell for a related product.  The <em>_upsell</em> tag uses the name in the product link, called a handle, to show a one-click buy link for a product that customers may also like.</p><p>The product handle is just the name shown in the link to a product. A necklace at <em>/products/necklace</em> would have the handle <em>necklace</em>.  A ring at <em>/products/signet-ring-gold</em> would have the handle <em>signet-ring-gold</em>.</p><p>You can tag this product with <em>_upsell_necklace</em> to show the necklace goes well with this product.</p><p><a href=\"https://invisiblethemes.com/link/broadcast/docs/upsell\" rel=\"noopener\" target=\"_blank\">Learn more</a></p>"
+              }
+            },
+            "product-tab-2": {
+              "type": "tab_richtext",
+              "settings": {
+                "title": "Unique tab content",
+                "raw_content": "<p>Sometimes you want product tabs that are unique to each product. You can split your product description into unique tab content by adding <em><strong>H6</strong></em> headings between the paragraphs you want to split into tabs.</p><p>  For example, if you have a paragraph about sizing, you would add an <em><strong>H6</strong></em> heading with the word 'Size' above that paragraph.</p><p>The tab heading would be 'Size' and the tab content would be everything below the word Size.</p><p><a href=\"https://invisiblethemes.com/link/broadcast/docs/tabs\" rel=\"noopener\" target=\"_blank\">Learn more</a></p>"
+              }
+            },
+            "product-tab-3": {
+              "type": "tab_description",
+              "settings": {}
+            }
+          },
+          "block_order": [
+            "product-tab-1",
+            "product-tab-2",
+            "product-tab-3"
+          ],
+          "settings": {}
+        },
+        "page-contact": {
+          "type": "page-contact",
+          "blocks": {
+            "contact-1": {
+              "type": "text",
+              "settings": {
+                "title": "Full Name"
+              }
+            },
+            "contact-2": {
+              "type": "email",
+              "settings": {
+                "title": "Email"
+              }
+            },
+            "contact-3": {
+              "type": "body",
+              "settings": {
+                "title": "Message"
+              }
+            },
+            "contact-4": {
+              "type": "spacer",
+              "settings": {
+                "line": false
+              }
+            },
+            "contact-5": {
+              "type": "formHeading",
+              "settings": {
+                "title": "Optional:"
+              }
+            },
+            "contact-6": {
+              "type": "checkbox",
+              "settings": {
+                "title": "This is urgent"
+              }
+            },
+            "contact-7": {
+              "type": "select",
+              "settings": {
+                "title": "How did you hear about us:",
+                "label-one": "- Pick an option -",
+                "label-two": "Instagram / Facebook",
+                "label-three": "Web search",
+                "label-four": "Print Ad",
+                "label-five": "From a friend",
+                "label-six": ""
+              }
+            }
+          },
+          "block_order": [
+            "contact-1",
+            "contact-2",
+            "contact-3",
+            "contact-4",
+            "contact-5",
+            "contact-6",
+            "contact-7"
+          ],
+          "settings": {
+            "title": ""
+          }
+        },
+        "index-hero": {
+          "type": "index-hero",
+          "settings": {
+            "height": "screen-height-full",
+            "title": "Broadcast theme",
+            "description": "A full featured Shopify theme built for modern commerce",
+            "link": "/collections/all"
+          }
+        },
+        "index-image-with-product": {
+          "type": "index-image-with-text",
+          "blocks": {
+            "brick-product-0": {
+              "type": "product",
+              "settings": {
+                "title": "Sell with style"
+              }
+            },
+            "brick-product-1": {
+              "type": "image",
+              "settings": {
+                "title": "Commerce first",
+                "description": "Focus on your products with innovative sections focused on selling",
+                "link": "/collections/all"
+              }
+            }
+          },
+          "block_order": [
+            "brick-product-0",
+            "brick-product-1"
+          ],
+          "settings": {}
+        },
+        "index-image-with-text": {
+          "type": "index-image-with-text",
+          "blocks": {
+            "brick-0": {
+              "type": "image",
+              "settings": {
+                "title": "Social by nature",
+                "description": "A theme built from the ground up for modern promotion",
+                "link": "/collections/all"
+              }
+            },
+            "brick-1": {
+              "type": "text",
+              "settings": {
+                "subheading": "Delete your apps",
+                "title": "Broadcast has that feature",
+                "text": "<p>Upsells, promos, shipping info in the cart</p>",
+                "align_text": "text-center",
+                "button_text": "",
+                "button_style": "caps--large"
+              }
+            }
+          },
+          "block_order": [
+            "brick-0",
+            "brick-1"
+          ],
+          "settings": {}
+        },
+        "index-map": {
+          "type": "index-map",
+          "settings": {}
+        },
+        "index-slideshow": {
+          "type": "index-slideshow",
+          "blocks": {
+            "index-slideshow-0": {
+              "type": "image",
+              "settings": {
+                "title": "Broadcast theme",
+                "description": "The theme you need to take your store the the next level",
+                "link_text": "Let's shop",
+                "link": "/collections/all"
+              }
+            },
+            "index-slideshow-1": {
+              "type": "image",
+              "settings": {
+                "title": "Broadcast theme",
+                "description": "Never going to let you down, never gonna run slow and desert you",
+                "link_text": "Let's roll",
+                "link": "/collections/all"
+              }
+            }
+          },
+          "block_order": [
+            "index-slideshow-0",
+            "index-slideshow-1"
+          ],
+          "settings": {
+            "autoplay": false
+          }
+        },
+        "index-collections-list": {
+          "type": "index-collections-list",
+          "blocks": {
+            "index-collections-list-0": {
+              "type": "collection",
+              "settings": {}
+            },
+            "index-collections-list-1": {
+              "type": "collection",
+              "settings": {}
+            },
+            "index-collections-list-2": {
+              "type": "collection",
+              "settings": {}
+            },
+            "index-collections-list-3": {
+              "type": "collection",
+              "settings": {}
+            }
+          },
+          "block_order": [
+            "index-collections-list-0",
+            "index-collections-list-1",
+            "index-collections-list-2",
+            "index-collections-list-3"
+          ],
+          "settings": {}
+        },
+        "index-background-video": {
+          "type": "index-background-video",
+          "settings": {
+            "overlay_opacity": 10,
+            "overlay_color": "#000000",
+            "title": "Modern design",
+            "main_subheading": "You love to see it, a theme so fresh you want to brush your teeth with it",
+            "btn_text": "Let's go",
+            "btn_link": "/collections/all"
+          }
+        },
+        "index-rich-text": {
+          "type": "index-rich-text",
+          "settings": {
+            "subheading": "Time is money",
+            "title": "Built for speed",
+            "text": "<p>Broadcast was built from the ground up to take advantage of modern development techniques that make your site run as fast as possible.  Using progressive technique like image lazy-loading, code splitting, and preloading, Broadcast is the fast and nimble platform your store needs to level up.  Customers are not patient, and you should not be settling for less.</p>",
+            "text_columns": 2,
+            "button_text": "Ready set go",
+            "button_style": "caps--large"
+          }
+        },
+        "index-look": {
+          "type": "index-look",
+          "blocks": {
+            "index-look-0": {
+              "type": "product",
+              "settings": {
+                "bg_position": "left-center",
+                "position_x": 18
+              }
+            }
+          },
+          "block_order": [
+            "index-look-0"
+          ],
+          "settings": {}
+        },
+        "index-products": {
+          "type": "index-products",
+          "settings": {}
+        },
+        "index-blog": {
+          "type": "index-blog",
+          "settings": {}
+        },
+        "index-newsletter": {
+          "type": "index-newsletter",
+          "settings": {}
+        },
+        "index-icons": {
+          "type": "index-text-row",
+          "blocks": {
+            "index-icon-0": {
+              "type": "text-item",
+              "settings": {
+                "icon_name": "icon-lock-card",
+                "title": "Secure transactions",
+                "text": "Transactions are handled with bank-grade security."
+              }
+            },
+            "index-icon-1": {
+              "type": "text-item",
+              "settings": {
+                "icon_name": "icon-basket-like",
+                "title": "Simple checkout",
+                "text": "Our secure checkout is quick and easy to use."
+              }
+            },
+            "index-icon-2": {
+              "type": "text-item",
+              "settings": {
+                "icon_name": "icon-chat",
+                "title": "Get in touch",
+                "text": "Have questions? Get in touch with us at any time."
+              }
+            }
+          },
+          "block_order": [
+            "index-icon-0",
+            "index-icon-1",
+            "index-icon-2"
+          ],
+          "settings": {
+            "text_alignment": "left"
+          }
+        }
+      },
+      "content_for_index": [
+        "index-hero",
+        "index-image-with-product",
+        "index-image-with-text",
+        "index-products",
+        "index-collections-list",
+        "index-map",
+        "index-background-video",
+        "index-rich-text",
+        "index-slideshow",
+        "index-blog",
+        "index-look",
+        "index-newsletter",
+        "index-icons"
+      ]
+    },
+    "Modern": {
+      "text_color": "#2b2b2b",
+      "bg_color": "#ffffff",
+      "secondary_bg_color": "#f7f9fa",
+      "accent_bright": "#007efc",
+      "accent_secondary": "#2B2B2B",
+      "site_border_color": "#f3f3f3",
+      "link_color": "#2b333b",
+      "link_hover_color": "#007efc",
+      "header_bg": "#ffffff",
+      "header_link": "#3b434b",
+      "header_link_hover": "#007efc",
+      "menu_bg_color": "#2b2b2b",
+      "menu_border_color": "#2b2b2b",
+      "menu_link_color": "#ffffff",
+      "menu_link_hover_color": "#c8e4f2",
+      "submenu_bg_color": "#2b2b2b",
+      "submenu_link_color": "#ffffff",
+      "submenu_link_hover_color": "#c8e4f2",
+      "menu_transparent_color": "#ffffff",
+      "footer_bg": "#1f1f1f",
+      "footer_text": "#fafafa",
+      "footer_link": "#e1e1e1",
+      "footer_link_hover": "#808080",
+      "type_heading_font": "monotype_news_gothic_n4",
+      "type_heading_size": 100,
+      "type_base_font": "monotype_news_gothic_n4",
+      "type_body_size": 95,
+      "animations_enable": false,
+      "image_hover_enable": false,
+      "sale_tags_enable": true,
+      "sale_background_color": "#ed6161",
+      "sale_text_color": "#ffffff",
+      "checkout_logo_position": "left",
+      "checkout_logo_size": "medium",
+      "checkout_body_background_color": "#fff",
+      "checkout_input_background_color_mode": "white",
+      "checkout_sidebar_background_color": "#fafafa",
+      "checkout_heading_font": "Open Sans",
+      "checkout_body_font": "Open Sans",
+      "checkout_accent_color": "#007efc",
+      "checkout_button_color": "#007efc",
+      "checkout_error_color": "#ed6161",
+      "sections": {
+        "header": {
+          "type": "header",
+          "settings": {}
+        },
+        "announcement": {
+          "type": "announcement",
+          "settings": {
+            "enable": true,
+            "message": "Broadcast Theme",
+            "more": "Sell with style"
+          }
+        },
+        "footer": {
+          "type": "footer",
+          "blocks": {
+            "footer-0": {
+              "type": "linklist",
+              "settings": {
+                "linklist": "main-menu"
+              }
+            },
+            "footer-1": {
+              "type": "social",
+              "settings": {
+                "title": "Social",
+                "richtext": "<p>Stay current with updates from our social channels.</p>"
+              }
+            },
+            "footer-2": {
+              "type": "newsletter",
+              "settings": {
+                "richtext": "<p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>",
+                "enable_name": false
+              }
+            }
+          },
+          "block_order": [
+            "footer-0",
+            "footer-1",
+            "footer-2"
+          ],
+          "settings": {
+            "footer_payment_enable": false
+          }
+        },
+        "popups": {
+          "type": "popups",
+          "blocks": {
+            "popups-0": {
+              "type": "cookie",
+              "settings": {
+                "show_cookies_popup": true
+              }
+            }
+          },
+          "block_order": [
+            "popups-0"
+          ],
+          "settings": {}
+        },
+        "product": {
+          "type": "product",
+          "blocks": {
+            "product-tab-1": {
+              "type": "tab_richtext",
+              "settings": {
+                "title": "Upsell tags",
+                "raw_content": "<p>Tag this product with an <em>_upsell</em> tag to show an upsell for a related product.  The <em>_upsell</em> tag uses the name in the product link, called a handle, to show a one-click buy link for a product that customers may also like.</p><p>The product handle is just the name shown in the link to a product. A necklace at <em>/products/necklace</em> would have the handle <em>necklace</em>.  A ring at <em>/products/signet-ring-gold</em> would have the handle <em>signet-ring-gold</em>.</p><p>You can tag this product with <em>_upsell_necklace</em> to show the necklace goes well with this product.</p><p><a href=\"https://invisiblethemes.com/link/broadcast/docs/upsell\" target=\"_blank\">Learn more</a></p>"
+              }
+            },
+            "product-tab-2": {
+              "type": "tab_richtext",
+              "settings": {
+                "title": "Unique tab content",
+                "raw_content": "<p>Sometimes you want product tabs that are unique to each product. You can split your product description into unique tab content by adding <em><strong>H6</strong></em> headings between the paragraphs you want to split into tabs.</p><p>  For example, if you have a paragraph about sizing, you would add an <em><strong>H6</strong></em> heading with the word 'Size' above that paragraph.</p><p>The tab heading would be 'Size' and the tab content would be everything below the word Size.</p><p><a href=\"https://invisiblethemes.com/link/broadcast/docs/tabs\" target=\"_blank\">Learn more</a></p>"
+              }
+            },
+            "product-tab-3": {
+              "type": "tab_description",
+              "settings": {}
+            }
+          },
+          "block_order": [
+            "product-tab-1",
+            "product-tab-2",
+            "product-tab-3"
+          ],
+          "settings": {}
+        },
+        "page-contact": {
+          "type": "page-contact",
+          "blocks": {
+            "contact-1": {
+              "type": "text",
+              "settings": {
+                "title": "Full Name"
+              }
+            },
+            "contact-2": {
+              "type": "email",
+              "settings": {
+                "title": "Email"
+              }
+            },
+            "contact-3": {
+              "type": "body",
+              "settings": {
+                "title": "Message"
+              }
+            },
+            "contact-4": {
+              "type": "spacer",
+              "settings": {
+                "line": false
+              }
+            },
+            "contact-5": {
+              "type": "formHeading",
+              "settings": {
+                "title": "Optional:"
+              }
+            },
+            "contact-6": {
+              "type": "checkbox",
+              "settings": {
+                "title": "This is urgent"
+              }
+            },
+            "contact-7": {
+              "type": "select",
+              "settings": {
+                "title": "How did you hear about us:",
+                "label-one": "- Pick an option -",
+                "label-two": "Instagram / Facebook",
+                "label-three": "Web search",
+                "label-four": "Print Ad",
+                "label-five": "From a friend",
+                "label-six": ""
+              }
+            }
+          },
+          "block_order": [
+            "contact-1",
+            "contact-2",
+            "contact-3",
+            "contact-4",
+            "contact-5",
+            "contact-6",
+            "contact-7"
+          ],
+          "settings": {
+            "title": ""
+          }
+        },
+        "index-hero": {
+          "type": "index-hero",
+          "settings": {
+            "height": "screen-height-full",
+            "title": "Broadcast theme",
+            "description": "A full featured Shopify theme built for modern commerce",
+            "link": "/collections/all"
+          }
+        },
+        "index-image-with-product": {
+          "type": "index-image-with-text",
+          "blocks": {
+            "brick-product-0": {
+              "type": "product",
+              "settings": {
+                "title": "Sell with style"
+              }
+            },
+            "brick-product-1": {
+              "type": "image",
+              "settings": {
+                "title": "Commerce first",
+                "description": "Focus on your products with innovative sections focused on selling",
+                "link": "/collections/all"
+              }
+            }
+          },
+          "block_order": [
+            "brick-product-0",
+            "brick-product-1"
+          ],
+          "settings": {}
+        },
+        "index-image-with-text": {
+          "type": "index-image-with-text",
+          "blocks": {
+            "brick-0": {
+              "type": "image",
+              "settings": {
+                "title": "Social by nature",
+                "description": "A theme built from the ground up for modern promotion",
+                "link": "/collections/all"
+              }
+            },
+            "brick-1": {
+              "type": "text",
+              "settings": {
+                "subheading": "Delete your apps",
+                "title": "Broadcast has that feature",
+                "text": "<p>Upsells, promos, shipping info in the cart</p>",
+                "align_text": "text-center",
+                "button_text": "",
+                "button_style": "caps--large"
+              }
+            }
+          },
+          "block_order": [
+            "brick-0",
+            "brick-1"
+          ],
+          "settings": {}
+        },
+        "index-map": {
+          "type": "index-map",
+          "settings": {}
+        },
+        "index-slideshow": {
+          "type": "index-slideshow",
+          "blocks": {
+            "index-slideshow-0": {
+              "type": "image",
+              "settings": {
+                "title": "Broadcast theme",
+                "description": "The theme you need to take your store the the next level",
+                "link_text": "Let's shop",
+                "link": "/collections/all"
+              }
+            },
+            "index-slideshow-1": {
+              "type": "image",
+              "settings": {
+                "title": "Broadcast theme",
+                "description": "Never going to let you down, never gonna run slow and desert you",
+                "link_text": "Let's roll",
+                "link": "/collections/all"
+              }
+            }
+          },
+          "block_order": [
+            "index-slideshow-0",
+            "index-slideshow-1"
+          ],
+          "settings": {
+            "autoplay": false
+          }
+        },
+        "index-collections-list": {
+          "type": "index-collections-list",
+          "blocks": {
+            "index-collections-list-0": {
+              "type": "collection",
+              "settings": {}
+            },
+            "index-collections-list-1": {
+              "type": "collection",
+              "settings": {}
+            },
+            "index-collections-list-2": {
+              "type": "collection",
+              "settings": {}
+            },
+            "index-collections-list-3": {
+              "type": "collection",
+              "settings": {}
+            }
+          },
+          "block_order": [
+            "index-collections-list-0",
+            "index-collections-list-1",
+            "index-collections-list-2",
+            "index-collections-list-3"
+          ],
+          "settings": {}
+        },
+        "index-background-video": {
+          "type": "index-background-video",
+          "settings": {
+            "overlay_opacity": 10,
+            "overlay_color": "#000000",
+            "title": "Modern design",
+            "main_subheading": "You love to see it, a theme so fresh you want to brush your teeth with it",
+            "btn_text": "Let's go",
+            "btn_link": "/collections/all"
+          }
+        },
+        "index-rich-text": {
+          "type": "index-rich-text",
+          "settings": {
+            "subheading": "Time is money",
+            "title": "Built for speed",
+            "text": "<p>Broadcast was built from the ground up to take advantage of modern development techniques that make your site run as fast as possible.  Using progressive technique like image lazy-loading, code splitting, and preloading, Broadcast is the fast and nimble platform your store needs to level up.  Customers are not patient, and you should not be settling for less.</p>",
+            "text_columns": 2,
+            "button_text": "Ready set go",
+            "button_style": "caps--large"
+          }
+        },
+        "index-look": {
+          "type": "index-look",
+          "blocks": {
+            "index-look-0": {
+              "type": "product",
+              "settings": {
+                "bg_position": "left-center",
+                "position_x": 18
+              }
+            }
+          },
+          "block_order": [
+            "index-look-0"
+          ],
+          "settings": {}
+        },
+        "index-products": {
+          "type": "index-products",
+          "settings": {}
+        },
+        "index-blog": {
+          "type": "index-blog",
+          "settings": {}
+        },
+        "index-newsletter": {
+          "type": "index-newsletter",
+          "settings": {}
+        },
+        "index-icons": {
+          "type": "index-text-row",
+          "blocks": {
+            "index-icon-0": {
+              "type": "text-item",
+              "settings": {
+                "icon_name": "icon-lock-card",
+                "title": "Secure transactions",
+                "text": "Transactions are handled with bank-grade security."
+              }
+            },
+            "index-icon-1": {
+              "type": "text-item",
+              "settings": {
+                "icon_name": "icon-basket-like",
+                "title": "Simple checkout",
+                "text": "Our secure checkout is quick and easy to use."
+              }
+            },
+            "index-icon-2": {
+              "type": "text-item",
+              "settings": {
+                "icon_name": "icon-chat",
+                "title": "Get in touch",
+                "text": "Have questions? Get in touch with us at any time."
+              }
+            }
+          },
+          "block_order": [
+            "index-icon-0",
+            "index-icon-1",
+            "index-icon-2"
+          ],
+          "settings": {
+            "text_alignment": "left"
+          }
+        }
+      },
+      "content_for_index": [
+        "index-hero",
+        "index-image-with-product",
+        "index-image-with-text",
+        "index-products",
+        "index-collections-list",
+        "index-map",
+        "index-background-video",
+        "index-rich-text",
+        "index-slideshow",
+        "index-blog",
+        "index-look",
+        "index-newsletter",
+        "index-icons"
+      ]
+    },
+    "Bold": {
+      "text_color": "#2e2e2e",
+      "bg_color": "#ffffff",
+      "secondary_bg_color": "#fffee1",
+      "accent_bright": "#449fc9",
+      "accent_secondary": "#8098A3",
+      "site_border_color": "#2e2e2e",
+      "link_color": "#449fc9",
+      "link_hover_color": "#17678c",
+      "announcement_bg": "#fff980",
+      "announcement_text": "#2e2e2e",
+      "header_bg": "#ffffff",
+      "header_link": "#2e2e2e",
+      "header_link_hover": "#449fc9",
+      "menu_bg_color": "#ffffff",
+      "menu_border_color": "#2e2e2e",
+      "menu_link_color": "#2e2e2e",
+      "menu_link_hover_color": "#449fc9",
+      "submenu_bg_color": "#ffffff",
+      "submenu_link_color": "#2e2e2e",
+      "submenu_link_hover_color": "#449fc9",
+      "menu_transparent_color": "#ffffff",
+      "footer_bg": "#fffee1",
+      "footer_border": "#2e2e2e",
+      "footer_text": "#2e2e2e",
+      "footer_link": "#2e2e2e",
+      "footer_link_hover": "#449fc9",
+      "type_heading_font": "poppins_i9",
+      "type_heading_size": 125,
+      "type_base_font": "poppins_n4",
+      "type_body_size": 100,
+      "sale_background_color": "#FFF980",
+      "sale_text_color": "#000000",
+      "checkout_logo_position": "left",
+      "checkout_logo_size": "medium",
+      "checkout_heading_font": "Open Sans",
+      "checkout_body_font": "Open Sans",
+      "checkout_accent_color": "#449fc9",
+      "checkout_button_color": "#449fc9",
+      "checkout_error_color": "#FD6047",
+      "sections": {
+        "header": {
+          "type": "header",
+          "settings": {}
+        },
+        "announcement": {
+          "type": "announcement",
+          "settings": {
+            "enable": true,
+            "message": "Broadcast Theme",
+            "more": "Sell with style"
+          }
+        },
+        "footer": {
+          "type": "footer",
+          "blocks": {
+            "footer-0": {
+              "type": "linklist",
+              "settings": {
+                "linklist": "main-menu"
+              }
+            },
+            "footer-1": {
+              "type": "social",
+              "settings": {
+                "title": "Social",
+                "richtext": "<p>Stay current with updates from our social channels.</p>"
+              }
+            },
+            "footer-2": {
+              "type": "newsletter",
+              "settings": {
+                "richtext": "<p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>",
+                "enable_name": false
+              }
+            }
+          },
+          "block_order": [
+            "footer-0",
+            "footer-1",
+            "footer-2"
+          ],
+          "settings": {
+            "footer_payment_enable": false
+          }
+        },
+        "popups": {
+          "type": "popups",
+          "blocks": {
+            "popups-0": {
+              "type": "cookie",
+              "settings": {
+                "show_cookies_popup": true
+              }
+            }
+          },
+          "block_order": [
+            "popups-0"
+          ],
+          "settings": {}
+        },
+        "product": {
+          "type": "product",
+          "blocks": {
+            "product-tab-1": {
+              "type": "tab_richtext",
+              "settings": {
+                "title": "Upsell tags",
+                "raw_content": "<p>Tag this product with an <em>_upsell</em> tag to show an upsell for a related product.  The <em>_upsell</em> tag uses the name in the product link, called a handle, to show a one-click buy link for a product that customers may also like.</p><p>The product handle is just the name shown in the link to a product. A necklace at <em>/products/necklace</em> would have the handle <em>necklace</em>.  A ring at <em>/products/signet-ring-gold</em> would have the handle <em>signet-ring-gold</em>.</p><p>You can tag this product with <em>_upsell_necklace</em> to show the necklace goes well with this product.</p><p><a href=\"https://invisiblethemes.com/link/broadcast/docs/upsell\" target=\"_blank\">Learn more</a></p>"
+              }
+            },
+            "product-tab-2": {
+              "type": "tab_richtext",
+              "settings": {
+                "title": "Unique tab content",
+                "raw_content": "<p>Sometimes you want product tabs that are unique to each product. You can split your product description into unique tab content by adding <em><strong>H6</strong></em> headings between the paragraphs you want to split into tabs.</p><p>  For example, if you have a paragraph about sizing, you would add an <em><strong>H6</strong></em> heading with the word 'Size' above that paragraph.</p><p>The tab heading would be 'Size' and the tab content would be everything below the word Size.</p><p><a href=\"https://invisiblethemes.com/link/broadcast/docs/tabs\" target=\"_blank\">Learn more</a></p>"
+              }
+            },
+            "product-tab-3": {
+              "type": "tab_description",
+              "settings": {}
+            }
+          },
+          "block_order": [
+            "product-tab-1",
+            "product-tab-2",
+            "product-tab-3"
+          ],
+          "settings": {}
+        },
+        "page-contact": {
+          "type": "page-contact",
+          "blocks": {
+            "contact-1": {
+              "type": "text",
+              "settings": {
+                "title": "Full Name"
+              }
+            },
+            "contact-2": {
+              "type": "email",
+              "settings": {
+                "title": "Email"
+              }
+            },
+            "contact-3": {
+              "type": "body",
+              "settings": {
+                "title": "Message"
+              }
+            },
+            "contact-4": {
+              "type": "spacer",
+              "settings": {
+                "line": false
+              }
+            },
+            "contact-5": {
+              "type": "formHeading",
+              "settings": {
+                "title": "Optional:"
+              }
+            },
+            "contact-6": {
+              "type": "checkbox",
+              "settings": {
+                "title": "This is urgent"
+              }
+            },
+            "contact-7": {
+              "type": "select",
+              "settings": {
+                "title": "How did you hear about us:",
+                "label-one": "- Pick an option -",
+                "label-two": "Instagram / Facebook",
+                "label-three": "Web search",
+                "label-four": "Print Ad",
+                "label-five": "From a friend",
+                "label-six": ""
+              }
+            }
+          },
+          "block_order": [
+            "contact-1",
+            "contact-2",
+            "contact-3",
+            "contact-4",
+            "contact-5",
+            "contact-6",
+            "contact-7"
+          ],
+          "settings": {
+            "title": ""
+          }
+        },
+        "index-hero": {
+          "type": "index-hero",
+          "settings": {
+            "height": "screen-height-full",
+            "title": "Broadcast theme",
+            "description": "A full featured Shopify theme built for modern commerce",
+            "link": "/collections/all"
+          }
+        },
+        "index-image-with-product": {
+          "type": "index-image-with-text",
+          "blocks": {
+            "brick-product-0": {
+              "type": "product",
+              "settings": {
+                "title": "Sell with style"
+              }
+            },
+            "brick-product-1": {
+              "type": "image",
+              "settings": {
+                "title": "Commerce first",
+                "description": "Focus on your products with innovative sections focused on selling",
+                "link": "/collections/all"
+              }
+            }
+          },
+          "block_order": [
+            "brick-product-0",
+            "brick-product-1"
+          ],
+          "settings": {}
+        },
+        "index-image-with-text": {
+          "type": "index-image-with-text",
+          "blocks": {
+            "brick-0": {
+              "type": "image",
+              "settings": {
+                "title": "Social by nature",
+                "description": "A theme built from the ground up for modern promotion",
+                "link": "/collections/all"
+              }
+            },
+            "brick-1": {
+              "type": "text",
+              "settings": {
+                "subheading": "Delete your apps",
+                "title": "Broadcast has that feature",
+                "text": "<p>Upsells, promos, shipping info in the cart</p>",
+                "align_text": "text-center",
+                "button_text": "",
+                "button_style": "caps--large"
+              }
+            }
+          },
+          "block_order": [
+            "brick-0",
+            "brick-1"
+          ],
+          "settings": {}
+        },
+        "index-map": {
+          "type": "index-map",
+          "settings": {}
+        },
+        "index-slideshow": {
+          "type": "index-slideshow",
+          "blocks": {
+            "index-slideshow-0": {
+              "type": "image",
+              "settings": {
+                "title": "Broadcast theme",
+                "description": "The theme you need to take your store the the next level",
+                "link_text": "Let's shop",
+                "link": "/collections/all"
+              }
+            },
+            "index-slideshow-1": {
+              "type": "image",
+              "settings": {
+                "title": "Broadcast theme",
+                "description": "Never going to let you down, never gonna run slow and desert you",
+                "link_text": "Let's roll",
+                "link": "/collections/all"
+              }
+            }
+          },
+          "block_order": [
+            "index-slideshow-0",
+            "index-slideshow-1"
+          ],
+          "settings": {
+            "autoplay": false
+          }
+        },
+        "index-collections-list": {
+          "type": "index-collections-list",
+          "blocks": {
+            "index-collections-list-0": {
+              "type": "collection",
+              "settings": {}
+            },
+            "index-collections-list-1": {
+              "type": "collection",
+              "settings": {}
+            },
+            "index-collections-list-2": {
+              "type": "collection",
+              "settings": {}
+            },
+            "index-collections-list-3": {
+              "type": "collection",
+              "settings": {}
+            }
+          },
+          "block_order": [
+            "index-collections-list-0",
+            "index-collections-list-1",
+            "index-collections-list-2",
+            "index-collections-list-3"
+          ],
+          "settings": {}
+        },
+        "index-background-video": {
+          "type": "index-background-video",
+          "settings": {
+            "overlay_opacity": 10,
+            "overlay_color": "#000000",
+            "title": "Modern design",
+            "main_subheading": "You love to see it, a theme so fresh you want to brush your teeth with it",
+            "btn_text": "Let's go",
+            "btn_link": "/collections/all"
+          }
+        },
+        "index-rich-text": {
+          "type": "index-rich-text",
+          "settings": {
+            "subheading": "Time is money",
+            "title": "Built for speed",
+            "text": "<p>Broadcast was built from the ground up to take advantage of modern development techniques that make your site run as fast as possible.  Using progressive technique like image lazy-loading, code splitting, and preloading, Broadcast is the fast and nimble platform your store needs to level up.  Customers are not patient, and you should not be settling for less.</p>",
+            "text_columns": 2,
+            "button_text": "Ready set go",
+            "button_style": "caps--large"
+          }
+        },
+        "index-look": {
+          "type": "index-look",
+          "blocks": {
+            "index-look-0": {
+              "type": "product",
+              "settings": {
+                "bg_position": "left-center",
+                "position_x": 18
+              }
+            }
+          },
+          "block_order": [
+            "index-look-0"
+          ],
+          "settings": {}
+        },
+        "index-products": {
+          "type": "index-products",
+          "settings": {}
+        },
+        "index-blog": {
+          "type": "index-blog",
+          "settings": {}
+        },
+        "index-newsletter": {
+          "type": "index-newsletter",
+          "settings": {}
+        },
+        "index-icons": {
+          "type": "index-text-row",
+          "blocks": {
+            "index-icon-0": {
+              "type": "text-item",
+              "settings": {
+                "icon_name": "icon-lock-card",
+                "title": "Secure transactions",
+                "text": "Transactions are handled with bank-grade security."
+              }
+            },
+            "index-icon-1": {
+              "type": "text-item",
+              "settings": {
+                "icon_name": "icon-basket-like",
+                "title": "Simple checkout",
+                "text": "Our secure checkout is quick and easy to use."
+              }
+            },
+            "index-icon-2": {
+              "type": "text-item",
+              "settings": {
+                "icon_name": "icon-chat",
+                "title": "Get in touch",
+                "text": "Have questions? Get in touch with us at any time."
+              }
+            }
+          },
+          "block_order": [
+            "index-icon-0",
+            "index-icon-1",
+            "index-icon-2"
+          ],
+          "settings": {
+            "text_alignment": "left"
+          }
+        }
+      },
+      "content_for_index": [
+        "index-hero",
+        "index-image-with-product",
+        "index-image-with-text",
+        "index-products",
+        "index-collections-list",
+        "index-map",
+        "index-background-video",
+        "index-rich-text",
+        "index-slideshow",
+        "index-blog",
+        "index-look",
+        "index-newsletter",
+        "index-icons"
+      ]
+    }
+  }
+}
