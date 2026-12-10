@@ -59,19 +59,116 @@
   <title>{{ seo_title }}</title>
 
   {%- comment -%}
-    Each indexed page has its own description. Other pages use the description set in
-    Shopify admin (Search engine listing), and get no description tag if it is blank.
-    There is no store-wide fallback, so search results don't repeat one sentence.
+    Every page gets its own meta description, so search results never repeat the
+    store-wide description. Homepage, Abayas and About use fixed text. Other pages use
+    the description written in Shopify admin when there is one, and otherwise text built
+    from that page's own title, so no two pages share one.
   {%- endcomment -%}
-  {%- if template.name == 'index' -%}
-    {%- assign meta_description = 'TRZI is a Qatari fashion label reimagining the abaya with modern, minimal designs rooted in Gulf heritage. Explore the latest collection online.' -%}
-  {%- elsif template.name == 'collection' and collection.handle == 'abayas' -%}
-    {%- assign meta_description = 'Shop TRZI abayas: contemporary cuts and refined fabrics that carry Qatari tradition into everyday modern wear. Discover the newest styles.' -%}
-  {%- elsif template.name == 'page' and page.handle == 'about' -%}
-    {%- assign meta_description = 'Meet TRZI, a Qatar-born brand celebrating the modern woman by bridging a Qatari cultural garment with the global fashion world.' -%}
-  {%- else -%}
-    {%- assign meta_description = page_description | strip_html | strip -%}
+  {%- assign admin_description = page_description | strip_html | strip -%}
+  {%- if admin_description == shop.description -%}
+    {%- assign admin_description = '' -%}
   {%- endif -%}
+  {%- case template.name -%}
+    {%- when 'index' -%}
+      {%- assign meta_description = 'TRZI is a Qatari fashion label reimagining the abaya with modern, minimal designs rooted in Gulf heritage. Explore the latest collection online.' -%}
+
+    {%- when 'product' -%}
+      {%- if admin_description != blank -%}
+        {%- assign meta_description = admin_description -%}
+      {%- else -%}
+        {%- capture meta_description -%}Shop the {{ product.title | strip_html }} by TRZI: a modern piece inspired by Qatari heritage and designed for the contemporary woman.{%- endcapture -%}
+      {%- endif -%}
+
+    {%- when 'collection' -%}
+      {%- case collection.handle -%}
+        {%- when 'abayas' -%}
+          {%- assign meta_description = 'Shop TRZI abayas: contemporary cuts and refined fabrics that carry Qatari tradition into everyday modern wear. Discover the newest styles.' -%}
+        {%- when 'all', 'shop' -%}
+          {%- assign meta_description = 'Browse every TRZI piece in one place: abayas, ready-to-wear, head scarves and more, designed in Qatar for the modern woman.' -%}
+        {%- when 'latest-collection' -%}
+          {%- assign meta_description = 'See the newest arrivals from TRZI: the latest abayas and pieces where Qatari heritage meets contemporary design.' -%}
+        {%- when 'ready-to-wear' -%}
+          {%- assign meta_description = 'TRZI ready-to-wear: modern silhouettes with a Qatari sensibility, made to be worn straight from the hanger.' -%}
+        {%- when 'daily-attire' -%}
+          {%- assign meta_description = 'TRZI daily attire: comfortable, refined everyday pieces that bring a Qatari touch to the modern wardrobe.' -%}
+        {%- when 'head-scarfs' -%}
+          {%- assign meta_description = 'Shop TRZI head scarves, designed to complete your abaya with soft fabrics and a clean, modern finish.' -%}
+        {%- when 'merch' -%}
+          {%- assign meta_description = 'TRZI merch: branded pieces and accessories for those who love the TRZI look.' -%}
+        {%- when 'scnts' -%}
+          {%- assign meta_description = 'Discover TRZI scents, a fragrance line created to complement the TRZI wardrobe.' -%}
+        {%- else -%}
+          {%- if collection.description != blank -%}
+            {%- assign meta_description = collection.description | strip_html | strip -%}
+          {%- elsif admin_description != blank -%}
+            {%- assign meta_description = admin_description -%}
+          {%- else -%}
+            {%- capture meta_description -%}Shop the {{ collection.title | strip_html }} collection by TRZI: modern pieces inspired by Qatari heritage.{%- endcapture -%}
+          {%- endif -%}
+      {%- endcase -%}
+      {%- if current_tags -%}
+        {%- capture meta_description -%}{{ meta_description }} Filtered by {{ current_tags | join: ', ' }}.{%- endcapture -%}
+      {%- endif -%}
+      {%- if current_page != 1 -%}
+        {%- capture meta_description -%}{{ meta_description }} Page {{ current_page }}.{%- endcapture -%}
+      {%- endif -%}
+
+    {%- when 'list-collections' -%}
+      {%- assign meta_description = 'Explore all TRZI collections, from abayas to ready-to-wear and accessories, in one place.' -%}
+
+    {%- when 'page' -%}
+      {%- case page.handle -%}
+        {%- when 'about' -%}
+          {%- assign meta_description = 'Meet TRZI, a Qatar-born brand celebrating the modern woman by bridging a Qatari cultural garment with the global fashion world.' -%}
+        {%- when 'contact', 'contact-us' -%}
+          {%- assign meta_description = 'Get in touch with TRZI for questions about orders, sizing or our collections. We are happy to help.' -%}
+        {%- when 'services' -%}
+          {%- assign meta_description = 'Learn about the services TRZI offers to make shopping for your abaya simple and personal.' -%}
+        {%- when 'wishlist', 'swym-wishlist' -%}
+          {%- assign meta_description = 'Your TRZI wishlist: the abayas and pieces you have saved for later.' -%}
+        {%- else -%}
+          {%- if admin_description != blank -%}
+            {%- assign meta_description = admin_description -%}
+          {%- else -%}
+            {%- capture meta_description -%}{{ page.title | strip_html }}: information from TRZI, the Qatari fashion label reimagining the abaya.{%- endcapture -%}
+          {%- endif -%}
+      {%- endcase -%}
+
+    {%- when 'blog' -%}
+      {%- capture meta_description -%}Read the {{ blog.title | strip_html }} journal from TRZI: stories, styling notes and news from our studio.{%- endcapture -%}
+
+    {%- when 'article' -%}
+      {%- if admin_description != blank -%}
+        {%- assign meta_description = admin_description -%}
+      {%- else -%}
+        {%- assign meta_description = article.excerpt_or_content | strip_html | strip | truncate: 155 -%}
+      {%- endif -%}
+
+    {%- when 'cart' -%}
+      {%- assign meta_description = 'Review the items in your TRZI shopping bag and continue to secure checkout.' -%}
+
+    {%- when 'search' -%}
+      {%- if search.performed -%}
+        {%- capture meta_description -%}TRZI search results for "{{ search.terms | strip_html }}".{%- endcapture -%}
+      {%- else -%}
+        {%- assign meta_description = 'Search the TRZI store for abayas, collections and pieces by name.' -%}
+      {%- endif -%}
+
+    {%- when '404' -%}
+      {%- assign meta_description = 'This page could not be found. Return to TRZI to explore our latest abayas and collections.' -%}
+
+    {%- when 'gift_card' -%}
+      {%- assign meta_description = 'Your TRZI gift card.' -%}
+
+    {%- else -%}
+      {%- if template.directory == 'customers' -%}
+        {%- assign meta_description = 'Sign in to your TRZI account to view orders, manage addresses and check out faster.' -%}
+      {%- elsif admin_description != blank -%}
+        {%- assign meta_description = admin_description -%}
+      {%- else -%}
+        {%- capture meta_description -%}{{ page_title | strip_html | strip }} | TRZI{%- endcapture -%}
+      {%- endif -%}
+  {%- endcase -%}
   {%- unless meta_description == blank -%}
     <meta name="description" content="{{ meta_description | escape }}">
   {%- endunless -%}
